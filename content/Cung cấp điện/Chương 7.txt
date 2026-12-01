@@ -1,0 +1,29 @@
+Đường dây 3 pha có tổng trở R, X (Ohm), dòng điện tải IB(A), chiều dài dây là L(km), điện áp vận hành U (kV). Khi đường dây tải công suất P (kW), Q (kVAr) thì sụt áp trên đường dây được tính:
+a. $\Delta U = 3.I_B.(r_0.\cos\phi + x_0.\sin\phi).L$
+b. $\Delta U = 3.I_B.Z_0.L$
+*c. $\Delta U = \frac{P.R + Q.X}{U}$
+d. $\Delta U = \frac{P^2.R + Q^2.X}{U^2}$
+
+Giá trị Im của MCCB:
+a. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_{inst} = \text{I}_n\text{xK}_r$
+b. Ngưỡng tác động bảo vệ quá tải $\text{I}_m = \text{I}_n\text{xK}_r$
+*c. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_m = \text{I}_r\text{xK}_m$ 
+d. Ngưỡng tác động bảo vệ quá tải $\text{I}_r = \text{I}_n\text{xK}_r$
+
+Đường dây 3 pha có tổng trở R, X (Ohm), điện áp vận hành U (kV). Khi đường dây tải công suất P (kW), Q (kVAr) thì tổn thất công suất tác dụng trên đường dây bằng:
+*a. $\Delta P = (P^2 + Q^2)R/U^2$
+b. $\Delta P = S^2.(R+X)/U^2$
+c. $\Delta P = (P.R + Q.X)/U$
+d. $\Delta P = (P^2 + Q^2).X/U^2$
+
+Cho biết r0. x0 điện trở và điện kháng trên một đơn vị chiều dài đường dây (Ohm/m); $I_B$(A) là dòng điện chạy trên dây dẫn có chiều dài L (m). Tải có hệ số công suất là cosphi. Tổn thất điện áp trên đường dây 1 pha 2 dây như sau:
+a. $\Delta U = \sqrt{2}I_B.(r_0.\cos\varphi + x_0.\sin\varphi).L$
+*b. $\Delta U = 2I_B.(r_0.\cos\varphi + x_0.\sin\varphi).L$
+c. $\Delta U = \sqrt{3}I_B.(r_0.\cos\varphi + x_0.\sin\varphi).L$
+d. $\Delta U = \sqrt{3}I_B.(R.\cos\varphi + X.\sin\varphi)L$
+
+Tổng trở Z của đường dây phân phối trung thế gồm các thành phần:
+a. Điện dung C và cảm kháng X
+b. Điện trở R và điện dung C
+c. Điện cảm L và điện dung C
+*d. Điện trở R và cảm kháng X
