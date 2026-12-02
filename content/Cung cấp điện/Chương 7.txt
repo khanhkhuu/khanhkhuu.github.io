@@ -5,10 +5,10 @@ b. $\Delta U = 3.I_B.Z_0.L$
 d. $\Delta U = \frac{P^2.R + Q^2.X}{U^2}$
 
 Giá trị Im của MCCB:
-a. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_{inst} = \text{I}_n\text{xK}_r$
-b. Ngưỡng tác động bảo vệ quá tải $\text{I}_m = \text{I}_n\text{xK}_r$
-*c. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_m = \text{I}_r\text{xK}_m$ 
-d. Ngưỡng tác động bảo vệ quá tải $\text{I}_r = \text{I}_n\text{xK}_r$
+a. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_{inst} = \text{I}_n\times\text{K}_r$
+b. Ngưỡng tác động bảo vệ quá tải $\text{I}_m = \text{I}_n\times\text{K}_r$
+*c. Ngưỡng tác động bảo vệ ngắn mạch $\text{I}_m = \text{I}_r\times\text{K}_m$ 
+d. Ngưỡng tác động bảo vệ quá tải $\text{I}_r = \text{I}_n\times\text{K}_r$
 
 Đường dây 3 pha có tổng trở R, X (Ohm), điện áp vận hành U (kV). Khi đường dây tải công suất P (kW), Q (kVAr) thì tổn thất công suất tác dụng trên đường dây bằng:
 *a. $\Delta P = (P^2 + Q^2)R/U^2$
