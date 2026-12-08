@@ -4,7 +4,7 @@ b. Chiều dài dây dẫn
 c. Độ sụt áp trên dây dẫn
 d. Nhiệt độ của dây dẫn 
 
-Dây A70 nghĩa là:
+Dây A70 có nghĩa là:
 a. Dây đồng tiết diện 70mm$^2$
 *b. Dây nhôm tiết diện 70mm$^2$
 c. Cáp điện lực tiết diện 70mm$^2$
@@ -82,7 +82,7 @@ b. PE
 c. PVC
 d. XLPE
 
-Trên thang cáp có 3 mạch, xếp chồng 3 lớp cách điện, hệ số điều chỉnh K2 là:
+Trên thang cáp có 3 mạch, xếp chồng 3 lớp cáp điện, hệ số điều chỉnh K$_2$ là:
 a. $K_2$ = 0.72 x 0.8
 *b. $K_2$ = 0.72 x 0.73
 c. $K_2$ = 0.82 x 0.8
@@ -106,13 +106,13 @@ a. CVV
 c. CV
 d. CXV
 
-Máy biến áp cho S = 750kVA, cáp xuất hạ áp được kí hiệu:
+Máy biến áp cho S=750kVA, cáp xuất hạ áp được kí hiệu:
 a. 3x1Cx750mm$^2$ Cu/PVC
 b. 3x4Cx200mm$^2$ Cu/PVC/XLPE
 c. 4x3x1Cx200mm$^2$ Cu/PVC
 *d. 4x4Cx200mm$^2$ Cu/PVC
 
-Loại dây/cáp hạ áp sử dụng phổ biến của lưới phân phối hạ áp điện lực 3 pha là:
+Loại dây/ cáp hạ áp sử dụng phổ biến của lưới phân phối hạ áp điện lực 3 pha là:
 *a. LV – ABC
 b. AS
 c. Duplex
@@ -136,7 +136,7 @@ b. Dây nhôm A
 c. Dây nhôm lõi thép tăng cường ACSR
 *d. Dây đồng C
 
-Trên bản vẽ có ghi kí hiệu 4x1Cx25mm$^2$ E16mm$^2$ Cu/XLPE/PVC. Chiều dài đoạn dây cần thi công 10m, tổng chiều dài cáp dây dẫn bảo vệ cần mua:
+Trên bản vẽ có ghi kí hiệu 4x1Cx25mm$^2$+E16mm$^2$ Cu/XLPE/PVC. Chiều dài đoạn dây cần thi công 10m, tổng chiều dài cáp dây dẫn bảo vệ cần mua:
 *a. 16m
 b. 50m
 c. 25m
@@ -166,7 +166,7 @@ a. Chiều dài dây tối đa an toàn
 c. Sụt áp trong phạm vi cho phép
 d. Dòng điện không vượt quá giới hạn
 
-Hãy mô tả cấu tạo của cáp theo thứ tự 1 – 2 – 3 – 4 trong hình:
+Hãy mô tả cấu tạo của cáp theo thứ tự 1-2-3-4 trong hình:
 @img images/c8-1.png
 a. Ruột dẫn bằng đồng – Vỏ bọc bên ngoài – Lớp độn – Cách điện
 b. Ruột dẫn bằng đồng – Lớp độn – Cách điện – Vỏ bọc bên ngoài
