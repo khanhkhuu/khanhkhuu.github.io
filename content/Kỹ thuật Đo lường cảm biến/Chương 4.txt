@@ -94,7 +94,7 @@ b. $C = \frac{\omega U}{I}$
 c. $C = \frac{\omega I}{U}$
 d. $C = \frac{U}{\omega I}$
 
-Hai cuộn dây L và L được mắc nối tiếp với nhau vào nguồn điện 15V ; 500Hz. Điện áp đo được trên cuộn dây L là 4V. Biết điện cảm L = 8mH. Điện cảm L là:
+Hai cuộn dây L$_1$ và L$_2$ được mắc nối tiếp với nhau vào nguồn điện 15V ; 500Hz. Điện áp đo được trên cuộn dây L$_2$ là 4V. Biết điện cảm L$_2$ = 8mH. Điện cảm L$_1$ là:
 a. 28mH
 *b. 22mH
 c. 25mH
