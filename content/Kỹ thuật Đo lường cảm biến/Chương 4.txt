@@ -25,7 +25,7 @@ d. Tốc độ đo cao
 Mắc tụ điện vào nguồn điện xoay chiều 5V; tần số 100Hz thì đo được dòng điện qua tụ là 148mA. Điện dung của tụ điện là:
 a. 47,1mF
 b. 47,1nF
-*c. 47,1 F
+*c. 47,1$\mu$F
 d. 47,1F
 
 Điện trở R = 56Ω và cuộn dây L = 50mH được mắc nối tiếp với nhau vào nguồn điện 24V ; 100Hz. Dòng điện chạy trong mạch là 374mA. Điện áp U , U lần lượt là:
