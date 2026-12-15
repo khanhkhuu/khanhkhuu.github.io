@@ -1,6 +1,6 @@
 Ánh sáng ngày trời đầy mây, ánh sáng giàu bức xạ xanh da trời có nhiệt độ màu trong khoảng:
 a. 3000 – 4500$^o$K
-b. 6000 – 8000$^o$K
+*b. 6000 – 8000$^o$K
 c. 4500 – 5000$^o$K
 d. 2500 – 3000$^o$K
 
