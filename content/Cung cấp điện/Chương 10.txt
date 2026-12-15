@@ -55,9 +55,9 @@ d. Mật độ quang thông trên bề mặt được chiếu sáng
 
 Công thức tính độ rọi là:
 a. S = $\frac{E}{F}$
-b. S = $\frac{E}{S}$
-*c. S = $\frac{F}{S}$
-d. S = $\frac{S}{F}$
+b. F = $\frac{E}{S}$
+*c. E = $\frac{F}{S}$
+d. E = $\frac{S}{F}$
 
 Chỉ số hoàn màu viết tắt là:
 a. LLD
