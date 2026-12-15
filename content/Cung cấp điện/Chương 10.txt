@@ -42,10 +42,10 @@ c. Natri hạ áp
 d. Metal halide
 
 Hệ số hấp thụ sáng là tỉ số giữa:
-a. $\frac{F_i}/{F_𝜏}$
-*b. $\frac{F_𝜏}/{F_i}$
-c. $\frac{F_𝛼}/{F_i}$
-d. $\frac{F_𝜌}/{F_i}$
+a. $\frac{F_i}{F_𝜏}$
+*b. $\frac{F_𝜏}{F_i}$
+c. $\frac{F_𝛼}{F_i}$
+d. $\frac{F_𝜌}{F_i}$
 
 Cường độ sáng là:
 a. Là hàm phân bố phổ của năng lượng bức xạ 
