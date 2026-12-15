@@ -292,7 +292,7 @@ c. 22500Lm
 *d. 135000Lm
 
 Đường phân bố của các kiểu chiếu sáng dưới đây lần lượt là:
-@img @images/c10-6.png
+@img images/c10-6.png
 a. Hỗn hợp, trực tiếp, gián tiếp
 b. Gián tiếp, hỗn hợp, trực tiếp
 *c. Trực tiếp, hỗn hợp, gián tiếp
@@ -323,6 +323,7 @@ c. Bộ đèn bị bám bẩn
 *d. Tất cả đáp án
 
 Cho diện tích phòng học như hình dưới, mật độ công suất 12W/m$^2$ đèn huỳnh quang 40W. Cần bao nhiêu bóng cho phòng học này?
+@img images/c10-7.png
 a. 60 bóng
 b. 40 bóng
 c. 22 bóng
