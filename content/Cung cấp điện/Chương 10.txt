@@ -339,3 +339,9 @@ a. $\frac{E_{max}}{E_{min}}$ ≤ 1.8 và $\frac{E_{tb}}{E_{min}}$ ≤ 1.8
 *b. $\frac{E_{max}}{E_{tb}}$ ≤ 1.6 và $\frac{E_{tb}}{E_{min}}$ ≤ 1.6
 c. $\frac{E_{max}}{E_{tb}}$ ≤ 1.8 và $\frac{E_{tb}}{E_{min}}$ ≤ 1.8
 d. $\frac{E_{max}}{E_{min}}$ ≤ 1.6 và $\frac{E_{tb}}{E_{min}}$ ≤ 1.6 
+
+Hệ số xuyên sáng là tỉ số giữa:
+a. $\frac{F_\alpha}{F_i}$
+*b. $\frac{F_\tau}{F_i}$
+c. $\frac{F_\rho}{F_i}$
+d. $\frac{F_i}{F_\tau}$
