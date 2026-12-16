@@ -776,7 +776,7 @@ function openExportPrintWindow({ subjectName, examCount, questionCount, bodyHtml
 
       blocks.forEach(function (block) {
         var haystack = normalizeSearch(block.textContent || '');
-        var match = !query || haystack.indexOf(query) !== -1;
+        var match = !query || haystack.startsWith(query);
         block.classList.toggle('is-hidden', !match);
         if (match) shown += 1;
       });
