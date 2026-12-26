@@ -89,10 +89,10 @@ c. Điện trở bảo vệ
 d. Điện trở hạn dòng
 
 Hai volt kế A và B có cùng tầm đo, có độ nhạy $S_{A} > S_{B}$, nếu hai volt kế trên đặt vào đo cùng một nguồn điện áp thì volt kế nào có nội trở gây ra sai số phép đo lớn:
-a. Volt kế B
+*a. Volt kế B
 b. Cả hai volt kế có sai số như nhau
 c. Cả hai volt kế đều không gây ra sai số
-*d. Volt kế A
+d. Volt kế A
 
 Cơ cấu từ điện có độ nhạy $20\text{K}\Omega/\text{V}$, khi kim lệch ¼ độ lệch tối đa thì dòng điện đi qua cơ cấu là:
 a. $25\mu\text{A}$
