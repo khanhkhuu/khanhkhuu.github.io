@@ -58,8 +58,7 @@ a. Sai số giới hạn tính theo giá trị đo được
 c. Sai số giới hạn tính theo giá trị trung bình cộng số đo
 d. Sai số giới hạn tính theo giá trị thực của đại lượng cần đo
 
-Một vôn kế có sai số tầm đo ±1% ở tầm đo 300V, giới
-hạn sai số ở 120V là:
+Một vôn kế có sai số tầm đo ±1% ở tầm đo 300V, giới hạn sai số ở 120V là:
 a. 1%
 b. 10%
 c. 5%
@@ -140,7 +139,7 @@ d. U = 156 ± 2V
 Nếu các thiết bị đo có cùng cấp chính xác, thì phép đo trực tiếp có sai số:
 *a. Lớn hơn phép đo gián tiếp 
 b. Tất cả đều sai
-c. Nhỏ hơn phép đo gián tiếp
+c. Nhỏ hơn phép đo gián tiếp (đáp án này mới đúng)
 d. Bằng với phép đo gián tiếp
 
 Độ tin cậy của một thiết bị đo phụ thuộc vào:
@@ -178,3 +177,9 @@ a. 200KΩ
 b. 2KΩ
 c. 20KΩ
 *d. 2MΩ 
+
+Để giảm nhỏ sai số hệ thống thường dùng phương pháp:
+a. Cải tiến phương pháp đo
+*b. Kiểm định thiết bị đo thường xuyên
+c. Thực hiện phép đo nhiều lần
+d. Khắc phục môi trường

@@ -4,13 +4,11 @@ b. 8 bước
 c. 9 bước
 *d. 10 bước
 
-Khi đo góc lệch pha bằng phương pháp Lissajous, nếu
-trên màn hình dao động ký có dạng hình tròn thì góc
-lệch pha là:
-*a. 90
-b. 180
-c. 0
-d. 360
+Khi đo góc lệch pha bằng phương pháp Lissajous, nếu trên màn hình dao động ký có dạng hình tròn thì góc lệch pha là:
+*a. $90^\circ$
+b. $180^\circ$
+c. $0^\circ$
+d. $360^\circ$
 
 Lớp than chì xung quanh ống CRT màn huỳnh quang dùng để:
 a. Hấp thụ các điện tích gây nhiễu
@@ -97,7 +95,7 @@ Chức năng của dây đo dao động ký là:
 a. Bổ chính tần số cho dao động ký
 *b. Mở rộng giới hạn đo cho dao dộng ký
 c. Kết nối nguồn tín hiệu với máy đo
-d. Tất cả đều đúng
+d. Tất cả đều đúng (câu này mới đúng)
 
 Dao động ký 2 kênh loại 2 cathode phát ra 2 chùm tia điện tử có:
 a. 1 mạch khuếch đại dọc
@@ -160,9 +158,7 @@ b. U = h / S
 c. Tất cả đều sai
 d. U = S / h
 
-Khi đo góc lệch pha giữa 2 tín hiệu có cùng tần số, nếu
-kết quả trên màn hình dao động ký là một elip có 2 đỉnh
-nằm trong góc phần tư thứ 2 và 4 thì góc lệch pha là:
+Khi đo góc lệch pha giữa 2 tín hiệu có cùng tần số, nếu kết quả trên màn hình dao động ký là một elip có 2 đỉnh nằm trong góc phần tư thứ 2 và 4 thì góc lệch pha là:
 *a. $90^\circ < φ < 180^\circ$
 b. $90^\circ$
 c. $180^\circ < φ < 270^\circ$

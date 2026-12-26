@@ -35,8 +35,8 @@ c. Tất cả đều sai
 d. 14.000s
 
 Dùng 2 watt kế để đo công suất trong mạch 3 pha tải đối xứng, kết quả chỉ thị trên 2 watt kế là: $P_1 = 500W, P_2 = 2500W$ thì công suất tác dụng là:
-a. 1155W
-b. 3464W
+a. 1155W ($\frac{2000}{\sqrt{3}}$Var)
+b. 3464W (2000$\sqrt{3}$Var)
 c. 2000W
 *d. 3000W
 
@@ -264,12 +264,10 @@ a. 75
 c. 50
 d. 120
 
-Dùng 2 watt kế để đo công suất trong mạch 3 pha tải
-đối xứng, kết quả chỉ thị trên 2 watt kế là $P_1$ = 500W, $P_2$ =
-2500W thì công suất phản kháng của tải là:
-*a. 3464 Var
+Dùng 2 watt kế để đo công suất trong mạch 3 pha tải đối xứng, kết quả chỉ thị trên 2 watt kế là $P_1$ = 500W, $P_2$ = 2500W thì công suất phản kháng của tải là:
+*a. 3464 Var ($2000\sqrt{3}$Var)
 b. Tất cả đều sai
-c. 1155 Var
+c. 1155 Var ($\frac{2000}{\sqrt{3}}$Var)
 d. 3000 Var
 
 Điện kế 1 pha thường được chế tạo với cơ cấu đo kiểu:
@@ -360,5 +358,11 @@ d. 1 giờ
 Khi đo công suất tác dụng trên tải dùng watt kế kết hợp với biến dòng và biến điện áp thì công suất trên tải được xác định: Biết P: công suất chỉ tiêu watt kế ; $k_I = I_1 / I_2 ; k_U = U_2 / U_1$
 a. $P_t = P /(k_I .k_U)$
 *b. $P_t = P.k_I .k_U$
-c. $P_t = (P.k_I)/k_U$
+c. $P_t = (P.k_I)/k_U$ (đáp án này mới đúng)
 d. $P_t = P.(k_U / k_I)$
+
+Một công cơ có ghi 1200ws/vòng được dùng để đo điện năng trên tải, khi công tơ quay được 30 vòng thì điện năng mà tải đã tiêu thụ là:
+a. 40ws
+*b. 10wh
+c. 1/10wh
+d. 1/40ws
