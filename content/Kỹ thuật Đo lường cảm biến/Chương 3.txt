@@ -106,7 +106,7 @@ b. Lớn hơn rất nhiều
 c. Lớn hơn
 d. Nhỏ hơn
 
-Để đo điện áp 3 pha trị số lớn thường dùng vôn kế kết hợp với:
+Để đo điện áp 3 pha trị số lớn thường dùng volt kế kết hợp với:
 a. 1 máy biến điện áp 1 pha
 *b. 3 máy biến điện áp 1 pha
 c. 1 máy biến điện áp 3 pha

@@ -58,7 +58,7 @@ a. Sai số giới hạn tính theo giá trị đo được
 c. Sai số giới hạn tính theo giá trị trung bình cộng số đo
 d. Sai số giới hạn tính theo giá trị thực của đại lượng cần đo
 
-Một vôn kế có sai số tầm đo ±1% ở tầm đo 300V, giới hạn sai số ở 120V là:
+Một volt kế có sai số tầm đo ±1% ở tầm đo 300V, giới hạn sai số ở 120V là:
 a. 1%
 b. 10%
 c. 5%
@@ -154,7 +154,7 @@ a. Tỉ số giữa giá trị đo được với giá trị định mức
 c. Tỉ số giữa sai số tuyệt đối với giá trị đo được
 d. Tỉ số giữa sai số tuyệt đối với giá trị định mức
 
-Một vôn kế có giới hạn đo 250V, dùng vôn kế này đo điện áp 200V thì vôn kế chỉ 210V. Sai số tương đối của phép đo là:
+Một volt kế có giới hạn đo 250V, dùng volt kế này đo điện áp 200V thì volt kế chỉ 210V. Sai số tương đối của phép đo là:
 a. 10V
 *b. 5% 
 c. 4%

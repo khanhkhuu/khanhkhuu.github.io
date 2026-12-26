@@ -76,7 +76,7 @@ a. Có tính chất ngược nhau
 c. Là điện cảm
 d. Là điện dung
 
-Khi đo điện trở dùng vôn kế và ampere kế, nếu điện trở cần đo có trị số nhỏ thì thực hiện cách mắc:
+Khi đo điện trở dùng volt kế và ampere kế, nếu điện trở cần đo có trị số nhỏ thì thực hiện cách mắc:
 a. Tất cả đều sai
 b. Volt kế mắc song song ampere kế
 *c. Volt kế mắc sau ampere kế
