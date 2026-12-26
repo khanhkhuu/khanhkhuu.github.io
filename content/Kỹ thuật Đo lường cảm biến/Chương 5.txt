@@ -367,9 +367,16 @@ a. 40ws
 c. 1/10wh
 d. 1/40ws
 
-Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, I$_fs$ = 50 A, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm R$_1$, R$_2$, R$_3$
+Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, I$_fs$ = 50 A, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm R$_1$, R$_2$, R$_3$?
 @img img/chuong-5-3.png
 a. $R_1 \approx 11,8k\Omega; R_2 \approx 50,4k\Omega; R_3 \approx 267,1k\Omega; $
 b. $R_1 \approx 10,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 267,1k\Omega; $
 c. $R_1 \approx 11,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 260,1k\Omega; $
 *d. $R_1 \approx 11,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 267,1k\Omega; $
+
+Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, R$_0$ = 1k$\Omega$, I$_fs$ = 50 A, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm S$_AC$, S$_DC$?
+@img img/chuong-5-3.png
+a. $S_{AC} \approx 1,286k\Omega/V; S_{DC} \approx 10k\Omega/V $
+*b. $S_{AC} \approx 1,286k\Omega/V; S_{DC} \approx 20k\Omega/V $
+c. $S_{AC} \approx 2,286k\Omega/V; S_{DC} \approx 10k\Omega/V $
+d. $S_{AC} \approx 3,286k\Omega/V; S_{DC} \approx 30k\Omega/V $
