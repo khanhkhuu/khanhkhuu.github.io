@@ -389,7 +389,7 @@ a. $C = \frac{I^2}{\omega}\sqrt{U^2 I^2 - P^2}$
 c. $C = \frac{\omega}{I}\frac{1}{\sqrt{U^2 I^2 - P^2}}$
 d. $C = \frac{\omega}{I}\sqrt{U^2 I^2 - P^2}$
 
-Cho mạch đo điện trở dạng nối tiếp như hình vẽ. Biết $E_b = 1,5V, I_m = 75\mu\text{A}, R_{1} + R_{g} = 20kΩ$. Giá trị dòng điện qua cơ cấu đo khi điện trở R_{X} = 47kΩ
+Cho mạch đo điện trở dạng nối tiếp như hình vẽ. Biết $E_b = 1,5V, I_m = 75\mu\text{A}, R_{1} + R_{g} = 20kΩ$. Giá trị dòng điện qua cơ cấu đo khi điện trở R$_{X}$ = 47kΩ
 @img img/chuong-4-7.png
 a. 23,92$\mu\text{A}$
 b. 22,93$\mu\text{A}$
