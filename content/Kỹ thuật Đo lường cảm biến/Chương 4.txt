@@ -485,3 +485,9 @@ a. $332\mu\text{F}$ ± 5%
 b. 0,33nF ± 10%
 c. 3,3mF ± 10%
 *d. 3,3nF ± 5%
+
+Điện kế trong cầu Wheatstone đo điện trở thuộc loại
+a. Điện động
+b. Tất cả đều đúng
+c. Điện từ
+*d. Từ điện
