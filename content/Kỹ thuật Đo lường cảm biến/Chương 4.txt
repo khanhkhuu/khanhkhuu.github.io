@@ -435,7 +435,7 @@ d. Một chiều
 Khi đo điện trở, góc quay của kim càng lớn thì kết luận
 a. Điện trở càng lớn
 b. Điện trở rất lớn
-*c. Điện trở càng nhỏ (Đáp án có lẽ là Tùy loại máy đo)
+*c. Điện trở càng nhỏ (Đáp án có lẽ là Tùy loại máy đo hoặc đề sai)
 d. Tùy loại máy đo
 
 Trong ohm kế nối tiếp, khi thay đổi tầm đo thì dòng điện qua cơ cấu chỉ thị:
