@@ -357,8 +357,8 @@ d. 1 giờ
 
 Khi đo công suất tác dụng trên tải dùng watt kế kết hợp với biến dòng và biến điện áp thì công suất trên tải được xác định: Biết P: công suất chỉ tiêu watt kế ; $k_I = I_1 / I_2 ; k_U = U_2 / U_1$
 a. $P_t = P /(k_I .k_U)$
-*b. $P_t = P.k_I .k_U$
-c. $P_t = (P.k_I)/k_U$ (đáp án này mới đúng)
+*b. $P_t = P.k_I .k_U$ (đáp án đúng: $P_t = (P.k_I)/k_U$)
+c. $P_t = (P.k_I)/k_U$
 d. $P_t = P.(k_U / k_I)$
 
 Một công cơ có ghi 1200ws/vòng được dùng để đo điện năng trên tải, khi công tơ quay được 30 vòng thì điện năng mà tải đã tiêu thụ là:

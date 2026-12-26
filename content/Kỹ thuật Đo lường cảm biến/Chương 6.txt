@@ -93,9 +93,9 @@ d. Điện áp đặt vào cathode
 
 Chức năng của dây đo dao động ký là:
 a. Bổ chính tần số cho dao động ký
-*b. Mở rộng giới hạn đo cho dao dộng ký
+*b. Mở rộng giới hạn đo cho dao dộng ký (đáp án đúng: Tất cả đều đúng)
 c. Kết nối nguồn tín hiệu với máy đo
-d. Tất cả đều đúng (câu này mới đúng)
+d. Tất cả đều đúng
 
 Dao động ký 2 kênh loại 2 cathode phát ra 2 chùm tia điện tử có:
 a. 1 mạch khuếch đại dọc
