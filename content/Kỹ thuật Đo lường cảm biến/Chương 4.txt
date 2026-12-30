@@ -389,7 +389,7 @@ a. $C = \frac{I^2}{\omega}\sqrt{U^2 I^2 - P^2}$
 c. $C = \frac{\omega}{I}\frac{1}{\sqrt{U^2 I^2 - P^2}}$
 d. $C = \frac{\omega}{I}\sqrt{U^2 I^2 - P^2}$
 
-Cho mạch đo điện trở dạng nối tiếp như hình vẽ. Biết $E_b = 1,5V, I_m = 75\mu\text{A}, R_{1} + R_{g} = 20kΩ$. Giá trị dòng điện qua cơ cấu đo khi điện trở R_{X} = 47kΩ
+Cho mạch đo điện trở dạng nối tiếp như hình vẽ. Biết $E_b = 1,5V, I_m = 75\mu\text{A}, R_{1} + R_{g} = 20kΩ$. Giá trị dòng điện qua cơ cấu đo khi điện trở R$_{X}$ = 47kΩ
 @img img/chuong-4-7.png
 a. 23,92$\mu\text{A}$
 b. 22,93$\mu\text{A}$
@@ -435,7 +435,7 @@ d. Một chiều
 Khi đo điện trở, góc quay của kim càng lớn thì kết luận
 a. Điện trở càng lớn
 b. Điện trở rất lớn
-*c. Điện trở càng nhỏ
+*c. Điện trở càng nhỏ (Đáp án có lẽ là Tùy loại máy đo hoặc đề sai)
 d. Tùy loại máy đo
 
 Trong ohm kế nối tiếp, khi thay đổi tầm đo thì dòng điện qua cơ cấu chỉ thị:
@@ -485,3 +485,9 @@ a. $332\mu\text{F}$ ± 5%
 b. 0,33nF ± 10%
 c. 3,3mF ± 10%
 *d. 3,3nF ± 5%
+
+Điện kế trong cầu Wheatstone đo điện trở thuộc loại
+a. Điện động
+b. Tất cả đều đúng
+c. Điện từ
+*d. Từ điện

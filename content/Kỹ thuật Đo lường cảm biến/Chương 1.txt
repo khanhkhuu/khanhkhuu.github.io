@@ -183,3 +183,9 @@ a. Cải tiến phương pháp đo
 *b. Kiểm định thiết bị đo thường xuyên
 c. Thực hiện phép đo nhiều lần
 d. Khắc phục môi trường
+
+Sai số nào sau đây được dùng để đánh giá độ chính xác của dụng cụ đo?
+a. Sai số tương đối
+*b. Sai số quy dẫn cho phép lớn nhất
+c. Sai đó quy dẫn
+d. Sai số tuyệt đối
