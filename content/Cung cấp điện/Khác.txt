@@ -1,0 +1,163 @@
+Cho phụ tải 3 pha có sơ đồ như hình vẽ, điện trở suất của đồng =22,5 Ohmmm$^2$/km; xo xem như không đáng kể, cosphi=0.98. Sụt áp từ thanh cái 400V cho đến thiết bị:
+@img images/Screenshot 2026-12-30 093323.png
+a. 4.5V
+*b. 5.5V
+c. 12V
+d. 9.3V
+
+Mạng phân phối trung thế cung cấp điện cho hộ loại 1 phương án nào hợp lý:
+*a. ít nhất 2 nguồn (điện lực) riêng biệt và 2 nguồn dự phòng.
+b. 1 nguồn cấp điện cho sân bay và 2 máy phát dự phòng
+c. 1 nguồn cung cấp và hệ thống nguồn dự phòng: UPS, máy phát điện 
+d. 1 nguồn cấp điện cho 2 máy biến áp kết hợp với 1 máy phát dự phòng
+
+Trên nhãn MBA lực như hình vẽ, ý nghĩa ký hiệu Dyn11 có nghĩa là gì?
+a. Đồng bộ 3 pha 11 h
+b. Kiểu kết nối máy biến áp
+*c. Tổ đấu dây Tam giác/Sao (Delta/Star), trung tính trực tiếp nối đất 
+d. Tổ đấu dây Sao/Sao (Star/Star), trung tính trực tiếp nối đất
+
+Câu nào sau đây sai với lưới phân phối điện (trung, hạ):
+a. Cung cấp điện cho các hộ phụ tải
+b. Có điện áp cao 15-22kV
+*c. Thường sử dụng cáp bọc cách điện
+d. Có điện áp thấp 240/400V
+
+Đồng hổ đo điện năng được bố trí phía cao áp đối với trạm biến áp:
+*a. Khách hàng
+b. Công suất lớn
+c. Công cộng
+d. Công suất nhỏ
+
+MCCB thường là CB có:
+a. 1 cực
+b. 2 cực
+*c. 3 cực
+d. 4 cực
+
+Tiêu chuẩn IEC qui định độ lệch điện áp cho phép trong mạng hạ áp 240/400V là:
+a. $\Delta f=6\div 10\%$
+*b. $\Delta f=3\div 6\%$
+a. $\Delta V=1\div 4\%$
+a. $\Delta f=2\div 5\%$
+
+Phương án đi dây/cáp ngầm thường được sử dụng khi:
+a. Cần tăng cường bảo vệ an toàn cho dây/cáp
+b. Cấu hình mạng điện ít thay đổi
+c. Vị trí thiết bị ít thay đổi
+*d. Tất cả các câu trên
+
+Giá trị điện kháng trên một đơn vị chiều dài thanh dẫn hạ áp là:
+a. $0.10m \Omega/m$
+*b. $0.15m \Omega/m$
+c. $0.20m \Omega/m$
+d. $0.25m \Omega/m$
+
+Hệ thống chiếu sáng khẩn cấp là hệ thống nhằm mục đích:
+a. Tất cả đều đúng
+b. Chiếu sáng khu vực làm việc khi hệ thống chiếu sáng làm việc bị hỏng
+*c. Chiếu sáng chỉ dẫn người thoát khỏi khu vực nguy heierm khi có sự cố
+d. Chiếu sáng tăng cường khi hệ thống chiếu sáng chính không cung cấp đủ độ sáng
+
+Trường hợp nào không cần trang bị LA trên đường dây ra/vào trạm biến áp:
+a. Máy biến áp đặt trong nhà
+b. máy biến áp đặt ngoài trời
+c. Khu vực không có sét đánh vào trạm
+*d. Đường dây vào/ra là cáp ngầm được che chắn
+
+Ưu điểm của Ballash điện tử so với Ballast điện từ là:
+a. Không làm giảm tuổi thọ đèn
+*b. Tránh được hiện tượng hoạt nghiệm do tần số cao
+c. Cos$\Phi$ thấp
+d. Tất cả đều đúng
+
+Giá trị điện kháng của CB hạ áp là:
+a. $0.10m\Omega$
+*b. $0.15m\Omega$
+c. $0.20m\Omega$
+d. $0.25m\Omega$
+
+Giá trị điện trở của máy biến áp:
+a. Có thể xác định bằng bảng trang
+b. Tính theo công thức $R_T = \frac{\Delta P_N.U^2.10^3}{S_T}$
+c. Càng nhỏ khi công suất MBA càng lớn
+*d. Tất cả đều đúng
+
+Thời gian sử dụng công suất cực đại T$_{max}$ là:
+*a. Thời gian tương ứng với điện năng tiêu thụ và công suất cực đại trong một năm
+b. Thời gian tồn tại công suất cực đại trong năm
+c. Thời gian tương ứng với điện năng tiêu thụ cực đại
+d. Thời gian tiêu thụ công suất cực đại trong năm
+
+Bảo vệ chọn lọc theo mức dòng giữa các CB dựa trên nguyên tắc:
+a. Tất cả đều đúng
+b. Ngưỡng dòng tác động của cơ cấu nhiệt và từ của CB phụ lớn hơn của CB chính
+c. Có sự phân biệt giữa ngưỡng dòng tác động của CB chính và CB phụ
+*d. Ngưỡng dòng tác động của cơ cấu nhiệt và từ của CB chính lớn hơn của CB phụ
+
+MDB là chữ viết tắt của:
+*a. Tủ phân phối chính
+b. Tất cả các câu trên đều đúng
+c. Tủ phân phối phụ
+d. Tủ động lực
+
+Chức năng chính của DS là:
+*a. Cách ly
+b. Đóng cắt tải
+c. Bảo vệ chóng quá tải
+d. Bảo vệ chống ngắn mạch
+
+FCO thường được sử dụng để bảo vệ máy biến áp 22/0,4kV có công suất:
+a. S$\le$1000kVA
+b. Không giới hạn công suất
+*c. S$\le$560kVA
+d. S$\le$400kVA
+
+Hệ số sử dụng $K_u$ cho các thiết bị công nghiệp theo tiêu chuẩn IEC là:
+a. 0,5
+b. 0,6
+c. 0,7
+*d. 0,8
+
+Hệ số đồng thời $K_s$ phụ thuộc vào:
+a. Số thiết bị
+b. Chức năng mạch
+c. Chế độ hoạt động của phụ tải
+*d. Tất cả các câu trên
+
+Tính bảo vệ có chọn lọc giữa CB các tầng được đảm bảo khi:
+a. Đặc tuyến bảo vệ của CB phụ nằm hoàn toàn bên phải của đặc tuyến bảo vệ của CB chính
+*b. Đặc tuyến bảo vệ của CB phụ nằm hoàn toàn bên trái của đặc tuyến bảo vệ của CB chính
+c. Khi dòng định mức của CB chính lớn hơn dòng định mức của CB phụ
+d. Khi dòng nhảy của CB chính lớn hơn dòng nhảy của CB phụ
+
+Hộ loại 1 là:
+*a. Hộ yêu cầu cung cấp liên tục 100%
+b. Hộ được ưu tiên cấp điện với công suất yêu cầu 100%
+c. Hộ phụ tải công nghiệp có công suất lớn
+d. Hộ được xếp ưu tiên 1 trong lịch cấp điện của chi nhánh điện
+
+Sơ đồ phân phối hình tia trong mạng động lực được sử dụng trong trường hợp
+a. Các thiết bị có công suất vừa và nhỏ
+*b. Các thiết bị tập trung thành từng nhóm trong các phân xưởng
+c. Các thiết bị đặt dọc theo phân xưởng
+d. Tất cả các câu trên
+
+Chức năng chính của LBS là:
+a. Bảo vệ chống quá tải
+*b. Đóng cắt tải
+c. Cách ly
+d. Bảo vệ chống ngắn mạch
+
+Hộ loại 3 là:
+a. Hộ không được xếp ưu tiên trong lịch cấp điện của chi nhánh điện
+b. Có vốn đầu tư lớn và chi phí vận hành nhỏ
+c. Có vốn đầu tư không đổi
+*d. Hộ phụ tải mà mất điện sẽ gây thiệt hại về kinh thế
+
+Mục đích của việc bằng phẳng hóa đồ thị phụ tải là:
+a. Giảm tổng tổn thất công suất
+b. Tất cả các câu trên
+c. Giảm tổng điện năng tiêu thụ
+*d. Giảm công suất đặt của máy biến áp
+
