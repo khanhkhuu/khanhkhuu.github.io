@@ -161,3 +161,38 @@ b. Tất cả các câu trên
 c. Giảm tổng điện năng tiêu thụ
 *d. Giảm công suất đặt của máy biến áp
 
+Để có thể so sánh hai phương án về mặt kinh tế một cách đầy đủ cần kế thêm các yếu tố:
+a. Mức độ đầu tưu theo từng giai đoạn
+*b. Tất cả đều đúng
+c. Lãi suất
+d. Khả năng sử dụng vốn vào việc khác có hiệu quả cao hơn
+
+Giá trị điện kháng của máy biến áp:
+a. Càng nhỏ khi công suất MBA càng lớn
+b. Tính theo công thức $X_T = \sqrt{Z_T^2 - R_T^2}$
+*c. Tất cả đều đúng
+d. Có thể xác định bằng bảng tra
+
+Mục đích của việc tính toán ngắn mạch ba pha trong mạng hạ áp là:
+a. Kiểm tra sụt áp khi ngắn mạch
+*b. Kiểm tra ổn định nhiệt của cáp khi ngắn mạch
+c. Kiểm tra ổn định động của CB khi ngắn mạch
+d. Tất cả đều đúng
+
+Khi thời gian hoàn vốn nhỏ thì ưu thế về mặt kinh tế sẽ nghiêng về phương án:
+a. Có vốn đầu tư lớn và chi phí vận hành nhỏ
+b. Có vốn đầu tư không đổi
+*c. Có vốn đầu tư nhỏ và chi phí vận hành lớn
+d. Có chi phí vận hành không đổi
+
+Giá trị tổng trở của máy biến áp:
+a. Tất cả đều đúng
+*b. Tính theo công thức $Z_T = \frac{U_N\%.U^2.10}{S_T}$
+c. Càng lớn khi công suất MBA càng lớn
+d. Không thể xác định bằng bảng tra
+
+42. Công suất ngắn mạch phía nguồn của mạng phân phối trung áp:
+a. Có giá trị 250MVA
+b. Có giá trị 500MVA
+c. Được sử dụng để xác định tổng trở phía nguồn
+*d. Tất cả đều đúng
