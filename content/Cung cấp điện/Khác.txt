@@ -68,7 +68,7 @@ c. Khu vực không có sét đánh vào trạm
 Ưu điểm của Ballash điện tử so với Ballast điện từ là:
 a. Không làm giảm tuổi thọ đèn
 *b. Tránh được hiện tượng hoạt nghiệm do tần số cao
-c. Cos$\Phi$ thấp
+c. Cos$\varphi$ thấp
 d. Tất cả đều đúng
 
 Giá trị điện kháng của CB hạ áp là:
@@ -191,8 +191,315 @@ a. Tất cả đều đúng
 c. Càng lớn khi công suất MBA càng lớn
 d. Không thể xác định bằng bảng tra
 
-42. Công suất ngắn mạch phía nguồn của mạng phân phối trung áp:
+Công suất ngắn mạch phía nguồn của mạng phân phối trung áp:
 a. Có giá trị 250MVA
 b. Có giá trị 500MVA
 c. Được sử dụng để xác định tổng trở phía nguồn
 *d. Tất cả đều đúng
+
+Không được sử dụng biến áp dầu trong trường hợp:
+a. Máy biến áp có công suất S$\le$1000kVA 
+b. Ý muốn của chủ đầu tư 
+*c. Máy biến áp đặt trong tầng hầm nhà cao tầng
+d. Máy biến áp đặt ngoài trời
+
+Tổn thất công suất tác dụng trong mạng điện phụ tải tập trung được xác định theo biểu thức:
+*a. $\Delta P=\frac{P^2+Q^2}{U^2}r_0L$
+b. $\Delta P=\frac{P^2+Q^2}{U^2}x_0L$
+c. $\Delta P=\frac{PR+QX}{U}$
+d. $\Delta P=\frac{PX+QR}{U}$
+
+Mục đích đầu tiên của việc tính toán ngắn mạch ba pha là:
+*a. Xác định giá trị hiệu dụng dòng ngắn mạch
+b. Xác định giá trị dòng điện xung kích
+c. Kiểm tra ổn định nhiệt của thiết bị
+d. Kiểm tra ổn định lực điện động của thiết bị
+
+Mục đích của việc tính toán giá trị hiệu dụng dòng ngắn mạch ba pha trong mạng hạ áp là: 
+*a. Kiểm tra ổn định nhiệt của cáp và thiết bị khi ngắn mạch 
+b. Kiểm tra sụt áp khi ngắn mạch 
+c. Kiểm tra ổn định động của CB khi ngắn mạch 
+d. Tất cả đều đúng
+
+RCCB thường được bố trí: 
+*a. Trên mạch ổ cắm 
+b. Trên mạch máy phát điện  
+c. Trên mạch công suất lớn 
+d. Trên mạch công suất nhỏ
+
+Chức năng chính của LTD là:
+*a. Phân đoạn đường dây
+b. Bảo vệ chống quá tải và ngắn mạch
+c. Cách ly
+d. Đóng cắt tải
+
+Loại nhà máy điện nào đang có chủ trương xây dựng tại VN:
+a. Thủy điện
+b. Nhiệt điện
+*c. Điện hạt nhân
+d. Điện mặt trời
+
+Thiết bị nào sau đây thường không được sử dụng ở tủ phân phối hạ áp:
+a. Đồng hồ đo A và công tắc chuyển mạch
+b. Đồng hồ đo điện năng
+*c. Đồng hồ đo tần số
+d. Đồng hồ đo V và công tắc chuyển mạch
+
+SCADA là:
+*a. Hệ thống thu thập dữ liệu và điều kiển có giám sát
+b. Hệ thống bảo vệ rơ le thế hệ mới
+c. Hệ thống an ninh, an toàn lưới điện
+d. Trung tâm điều độ điện
+
+Chỉ số IP50 có nghĩa:
+a. Chống xâm nhập của vật thể (>1mm) và nước phun
+b. Chống xâm nhập của vật thể ( >1mm) và giọt nước
+*c. Chống xâm nhập của bụi và không chống nước
+d. Chống xâm nhập của vật thể (>2.5mm) và giọt nước
+
+Chức năng chính của máy cắt trung áp là:
+a. Cách ly
+b. Bảo vệ chống quá tải và ngắn mạch
+c. Tất cả đều đúng
+*d. Đóng cắt tải
+
+Chức năng chính của LA là:
+a. Cách ly
+*b. Bảo vệ chống sét lan truyền vào trạm biến áp
+c. Đóng cắt tải
+d. Phân đoạn đường dây
+
+Độ rọi tối thiểu phụ thuộc chủ yếu vào:
+a. Vật đứng yên hay chuyển động
+*b. Kích thước vật cần phân biệt
+c. Độ tương phản giữa vật và nền
+d. Tuổi thọ người lao động 
+
+Bảo vệ chọn lọc theo thời gian giữa các CB dựa trên nguyên tắc:
+a. Thời dòng tác động của CB chính nhanh hơn của CB phụ với cùng một giá trị dòng điện
+b. Tất cả đều đúng
+c. Có sự phân biệt giữa thời gian tác động của CB chính và CB phụ
+*d. Thời dòng tác động của CB chính chậm hơn của CB phụ với củng một giá trị dòng điện
+
+Bù kinh tế trong mạng hình tia nhằm mục đích:
+a. Giảm giá thành đầu tư hệ thống tụ bù
+b. Cực tiểu hóa tổn thất điện năng
+*c. Cực tiểu hóa tổn thất công suất tác dụng
+d. Giảm chi phí vận hành hệ thống tụ bù
+
+Hiện nay mạng phân phối trung thế thường sử dụng: 
+*a. Dây nhôm lõi thép 
+b. Dây nhôm 
+c. Cáp xoắn bọc cách điện 
+d. Tất cả đều đúng
+
+Đại lượng nào sau đây được sử dụng để đánh giá toàn diện chỉ tiêu kinh tế của một phương án CCĐ :
+a. Chi phí vận hành
+*b. Chi phí tính toán hàng năm
+c. Thời gian hoàn vốn
+d. Vốn đầu tư
+
+Câu nào sau đây sai với lưới truyền tải điện :
+a. Có điện áp cao 110, 220, 500kV
+b. Chiều dài đường dây lớn
+*c. Có nhiệm vụ cung cấp điện cho các phụ tải công suất lớn
+d. Truyền tải điện đi xa
+
+Khi phân nhóm phụ tải, điều nào sau đây thường không được chú ý:
+a. Các thiết bị bố trí gần nhau
+*b. Các thiết bị có cùng công suất
+c. Các thiết bị có cùng chức năng
+d. Phân sao dòng tải của các nhóm tương đối đồng đều
+
+Câu nào sai đối với hệ thống chiếu sáng trực tiếp:
+a. Tiết kiệm điện
+*b. Sử dụng khi trần thấp
+c. Sử dụng khi trần cao
+d. Chiếu sáng hàng lang
+
+Yếu tố nào sau đây không ảnh hưởng đến hệ số mất mát ánh sáng:
+a. Môi trường
+b. Loại đèn
+c. Chế độ lau đèn
+*d. Độ cao treo đèn
+
+Chức năng chính của máy biến dòng là:
+a. Bảo vệ chống quá tải
+b. Cách ly sơ cấp và thứ cấp
+*c. Biến đổi dòng điện sơ cấp thành dòng điện có giá trị 5A
+d. Bảo vệ chống ngắn mạch
+
+Điều nào sau đây sai với cầu chì HRC:
+*a. Chủ yếu để bảo vệ quá tải động cơ
+b. Có khả năng cắt lớn (đến 120kA)
+c. Có chức năng cách ly
+d. Có chức năng bảo vệ chống ngắn mạch
+
+Nhiệt độ mầu của nguồn sáng đặc trưng cho:
+a. Nhiệt độ của nguồn sáng
+b. Mầu sáng của vật được chiếu sáng
+c. Tất cả đều đúng
+*d. Mầu sắc của nguồn sáng
+
+Theo tiêu chuẩn IEC, giá trị cosφ yêu cầu là:
+a. 0,85
+b. 0,90
+*c. 0,93
+d. 0,95
+
+Để giảm tổn thất điện áp trên đường dây, biện pháp nào sau đây thường không được thực hiện:
+a. Bù
+b. Sử dụng cáp thay cho dây dẫn trên không
+c. Tăng cấp điện áp phân phối
+*d. Giảm công suất của hộ tiêu thụ  
+
+Câu nào sai đối với máy bù đồng bộ:
+*a. Mức tiêu hao công suất thấp 
+b. Công suất Q phát ra không phụ thuộc điện áp
+c. Vốn đầu tư cao 
+d. Có thể thu và phát Q
+
+Máy biến dòng (BI,TI,CT) hạ áp (LV) không cung cấp tín hiệu dòng điện cho: 
+a. Đồng hồ đo Ampere 
+b. Bảo vệ rơ le quá dòng
+*c. Rơ le nhiệt bảo vệ quá dòng 
+d. Đồng hồ đo kWh
+
+Công thức tính dòng ngắn mạch ba pha cực đại trong mạng hạ áp là:
+A. $I_N^3 = \frac{1,1U}{\sqrt{3} \cdot \sqrt{R_N^2 + X_N^2}}$
+B. $I_N^3 = \frac{U}{\sqrt{3} \cdot \sqrt{R_N^2 + X_N^2}}$
+C. Tất cả đều đúng
+*D. $I_N^3 = \frac{1,05U}{\sqrt{3} \cdot \sqrt{R_N^2 + X_N^2}}$ 
+
+Phương pháp quang thông tính toán chiếu sáng thường được áp dụng cho:
+a. Công trình có thiết bị tập trung thành từng khu vực
+b. Mọi loại công trình
+c. Công trình có trần thấp (Low bay)
+*d. Công trình có thiết bị phân phối đồng đều trên mặt phẳng làm việc
+
+Câu nào sai đối với hệ thống chiếu sáng gián tiếp:
+a. Tính thẩm mỹ cao
+*b. Tiết kiệm điện
+c. Giảm chói
+d. Cung cấp tiện nghi nhìn cao
+
+Trạm biến áp hợp bộ là trạm biến áp:
+*a. Máy biến áp tích hợp thiết bị đóng cắt, bảo vệ và phân phối trong một vỏ
+b. Bán theo bộ sản xuất theo yêu cầu của chủ đầu tư
+c. Đặt ngoài trời
+d. Đặt trong nhà
+
+Hệ số xung kích trong tính toán ngắn mạch phụ thuộc vào:
+a. Giá trị điện kháng ngắn mạch
+*b. Tất cả đều đúng
+c. Vị trí điểm ngắn mạch
+d. Giá trị điện trở ngắn mạch
+
+Cầu chì HRC là cầu chì:
+a. Có khả năng bảo vệ thấp và quá áp
+b. Có khả năng bảo vệ chọn lọc
+*c. Có khả năng cắt dòng ngắn mạch lớn
+d. Tất cả đều đúng
+
+Hệ số sử dụng CU là:
+*a. Tỷ số giữa quang thông nhận được trên mặt phẳng làm việc và quang thông do đèn phát ra
+b. Tỷ số giữa quang thông do đèn phát ra và quang thông nhận được trên mặt phẳng làm việc
+c. Hệ số sử dụng ánh sáng có xem xét đến ảnh hưởng mức độ bụi bẩn
+d. Hệ số sử dụng ánh sáng có xem xét đến ảnh hưởng của chế độ lau đèn
+
+Đảm bảo bảo vệ có chọn lọc là:
+a. CB nhánh chính và nhánh phụ cùng tác động
+b. Quá tải ở nhánh phụ thì CB nhánh phụ phải tác động
+c. Nếu CB nhánh không tác động thì CB nhánh chính tác động
+*d. Ngắn mạch ở nhánh nào thì chỉ CB nhánh đó tác động
+
+Ưu điểm của Ballast điện từ so với Ballast điện tử là:
+*a. Không làm giảm tuổi thọ đèn
+b. Giá thành rẻ
+c.  cao
+d. Tất cả đều đúng
+
+Tâm phụ tải thường được sử dụng để xác định:
+a. Vị trí đặt tủ phân phối
+*b. Tất cả đều đúng
+c. Vị trí đặt trạm biến áp
+d. Vị trí đặt tủ động lực
+
+Giá trị của hệ số quá tải lúc bình thường của MBA là:
+a. 1,3
+*b. $K_{qt}^{bt}=1+(1-K_{đk})0,3$
+c. Tùy thuộc nhiệt độ môi trường và công suất MBA
+d. 1,4
+
+Ưu điểm chính của nhà máy nhiệt điện là :
+a. Đơn giản trong vận hành và sửa chữa
+*b. Thời gian xây dựng ngắn, chi phí đầu tư thấp
+c. Chi phí phát điện chấp nhận được
+d. Có thể phát điện ngay khi nhận được yêu cầu của trung tâm điều độ điện
+
+Câu nào sau đây sai với máy cắt tải (LBS):
+a. Đóng/cắt lúc mang tải
+b. Thao tác bằng sào cách điện
+*c. Bảo vệ ngắn mạch và quá tải
+d. Bố trí trên cột
+
+Ưu điểm của LB FCO so với FCO là:
+a. Giá rẻ
+*b. Có thể đóng/cắt có tải
+c. Có khả năng cắt dòng ngắn mạch lớn hơn
+d. Tất cả đều đúng
+
+Chống sét van (LA) bảo vệ trạm biến áp 22/0,4kV có điện áp định mức là:
+*a. 13,8kV
+b. 15kV
+c. 22kV
+d. 24kV
+
+Loại máy cắt trung áp (MV-CB) phổ biến nhất hiện nay là :
+a. Máy cắt dầu (OCB)
+b. Máy cắt chân không (VCB)
+*c. Máy cắt SF6 (SF6 CB)
+d. Máy cắt không khí (ACB)
+
+Tín hiệu nào sau đây không được sử dụng để điều khiển tụ bù:
+*a. Công suất tác dụng P
+b. Điện áp V
+c. Công suất phản kháng Q
+d. Giá trị cos$\varphi$
+
+FCO có chức năng:
+a. Bảo vệ chống dòng chạm đất máy biến áp
+b. Bảo vệ quá tải máy biến áp
+*c. Bảo vệ ngắn mạch máy biến áp
+d. Bảo vệ thấp áp
+
+Chức năng chính của máy biến điện áp là:
+a. Bảo vệ chống ngắn mạch
+b. Bảo vệ chống quá tải
+c. Cách ly sơ cấp và thứ cấp
+*d. Biến đổi điện áp sơ cấp thành điện áp có giá trị 120V
+
+Máy biến điện áp hạ áp (LV-VT) không cung cấp tín hiệu điện áp cho:
+a. Đồng hồ đo Volt
+b. Đồng hồ đo kWh
+c. Bảo vệ rơ le thấp/quá áp
+*d. Rơ le từ bảo vệ ngắn mạch
+
+Để tăng cường độ tin cậy cung cấp điện trong mạng phân phối hình tia, điều nào sau đây không có hiệu quả:
+a. Sử dụng máy cắt tự đóng lại (Recloser)
+b. Chuyển tải sang tuyến dây lân cận
+c. Phân đoạn trục phân phối chính
+*d. Đặt máy cắt (Circuit Breaker) ở các vị trí cần thiết
+
+Câu nào sau đây sai với Recloser:
+a. Có thể đóng lặp lại nhiều lần
+b. Tái lập cấp điện nhanh
+c. Thường đặt trên các đường trục phân phối chính
+*d. Đơn giản trong thao tác và lắp đặt
+
+Thiết bị nào sau đây gây ra sóng hài trên lưới phân phối:
+a. Chỉnh lưu (Rectifier)
+*b. Tất cả đều đúng
+c. Nghịch lưu (Inverter)
+d. Thiết bị lưu điện (UPS)
+
