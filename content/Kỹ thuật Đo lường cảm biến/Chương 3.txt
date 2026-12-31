@@ -1,10 +1,14 @@
 Một máy biến dòng điện có thông số $100/5\text{A}$, được dùng để đo trong mạch. Biết khi luồn trực tiếp dây dẫn qua biến dòng thì dòng điện đầu ra đo được là $1,2\text{A}$. Cường độ dòng điện trong dây dẫn là:
+$$K_I = \frac{I_{1\text{đm}}}{I_{2\text{đm}}} = \frac{100}{5} = 20$$
+$$I_1 = I_2 \times K_I = 1,2\text{A} \times 20 = 24\text{A}$$
 *a. $24\text{A}$
 b. $6\text{A}$
 c. $20\text{A}$
 d. $40\text{A}$
 
 Một cơ cấu từ điện chịu được dòng điện có cường độ là $1\text{mA}$, nếu dùng cơ cấu trên kết hợp với mạch chỉnh lưu bán kỳ để đo dòng điện xoay chiều thì dòng điện đo được là:
+$$I_{\text{TB}} = \frac{I_{\max}}{\pi} = \frac{I\sqrt{2}}{\pi} \approx 0,45 \cdot I$$
+$$I = \frac{I_{\text{TB}} \cdot \pi}{\sqrt{2}} \approx \frac{1\text{ mA}}{0,45} \approx 2,22\text{ mA}$$
 *a. $2,22\text{ mA}$
 b. $1,11\text{ mA}$
 c. $1\text{ mA}$
