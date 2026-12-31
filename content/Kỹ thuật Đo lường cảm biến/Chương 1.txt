@@ -5,22 +5,16 @@ c. 3 cấp
 d. 2 cấp
 
 Một Ampere kế có giới hạn đo là 20A, cấp chính xác 1,5%. Tìm khoảng giá trị thực của dòng điện cần đo khi Ampere kế chỉ 12A.
-$$
-\begin{gathered}
-\Delta I_{max}=\frac{CCX \times I_{max}}{100\%}=\frac{1,5\%\times 20}{100\%}=0.3A \\
-I_{thực}=12\pm 0,3A
-\end{gathered}
-$$
+$$\Delta I_{max}=\frac{CCX \times I_{max}}{100\%}=\frac{1,5\%\times 20}{100\%}=0.3A \\
+I_{thực}=12\pm 0,3A$$
 *a. 11,7 ÷ 12,3A
 b. 11,6 ÷ 12,4A
 c. 11,5 ÷ 12,5A
 d. 11,8 ÷ 12,2A
 
 Một Volt kế có sai số tầm đo ±2%, ở tầm đo 300V, giới hạn sai số ở 150V là:
-$$
-\Delta U_{max} =\frac{2\% \times 300}{100\%}=6V \\
-\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{6}{150} \times 100\% = 4\%
-$$
+$$\Delta U_{max} =\frac{2\% \times 300}{100\%}=6V \\
+\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{6}{150} \times 100\% = 4\%$$
 a. 5%
 b. 3%
 *c. 4%
@@ -34,26 +28,26 @@ c. 10V
 d. 1,1V
 
 Một điện trở có thông số R = 330Ω ± 5%. Khoảng giá trị của điện trở này là:
-$$\Delta R = \frac{5\% \times 330\ \Omega}{100\%} = 16,5\ \Omega $$
-$$R_{\min} = 330 - 16,5 = 313,5\ \Omega$$
-$$R_{\max} = 330 + 16,5 = 346,5\ \Omega$$
+$$\Delta R = \frac{5\% \times 330\ \Omega}{100\%} = 16,5\ \Omega \\
+R_{\min} = 330 - 16,5 = 313,5\ \Omega \\
+R_{\max} = 330 + 16,5 = 346,5\ \Omega$$
 a. 325 ÷ 335 ohm
 b. 323,5 ÷ 337,5 ohm
 c. 328,5 ÷ 331,5 ohm
 *d. 313,5 ÷ 346,5 ohm
 
 Một Volt kế có giới hạn đo 250V, dùng Volt kế này đo điện áp 150V thì Volt kế chỉ 156V. Tính sai số tương đối của phép đo.
-$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}156 - 150\vert{} = 6\text{ V} $$
-$$\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{6}{150} \times 100\% = 4\%$$
+$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}156 - 150\vert{} = 6\text{ V} \\
+\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{6}{150} \times 100\% = 4\%$$
 a. 5%
 b. 8%
 *c. 4%
 d. 10%
 
 Sau nhiều lần đo điện trở, kết quả đo nằm trong khoảng 466,7 ÷ 473,3Ω. Kết quả phép đo này có thể viết lại là:
-$$R_{\text{TB}} = \frac{R_{\max} + R_{\min}}{2} = \frac{473,3 + 466,7}{2} = 470\ \Omega$$
-$$\Delta R = \frac{R_{\max} - R_{\min}}{2} = \frac{473,3 - 466,7}{2} = 3,3\ \Omega$$
-$$\varepsilon\% = \frac{\Delta R}{R_{\text{TB}}} \times 100\% = \frac{3,3}{470} \times 100\% \approx 0,7\%$$
+$$R_{\text{TB}} = \frac{R_{\max} + R_{\min}}{2} = \frac{473,3 + 466,7}{2} = 470\ \Omega \\
+\Delta R = \frac{R_{\max} - R_{\min}}{2} = \frac{473,3 - 466,7}{2} = 3,3\ \Omega \\
+\varepsilon\% = \frac{\Delta R}{R_{\text{TB}}} \times 100\% = \frac{3,3}{470} \times 100\% \approx 0,7\%$$
 a. R = 473,3 Ω ± 3,3%
 *b. R = 470 Ω ± 0,7% 
 c. R = 466,7 Ω ± 3,3%
@@ -78,16 +72,16 @@ c. Sai số giới hạn tính theo giá trị trung bình cộng số đo
 d. Sai số giới hạn tính theo giá trị thực của đại lượng cần đo
 
 Một volt kế có sai số tầm đo ±1% ở tầm đo 300V, giới hạn sai số ở 120V là:
-$$\Delta U_{\max} = \frac{1\% \times 300}{100\%} = 3\text{ V}$$
-$$\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{3}{120} \times 100\% = 2,5\%$$
+$$\Delta U_{\max} = \frac{1\% \times 300}{100\%} = 3\text{ V} \\
+\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{3}{120} \times 100\% = 2,5\%$$
 a. 1%
 b. 10%
 c. 5%
 *d. 2,5% 
 
 Một nguồn điện áp có điện áp định mức là 50V. Dùng Volt kế có tầm đo cực đại là 100V để đo điện áp này.Kết quả đo được là 50,2V. Tìm sai số tương đối của kết quả đo trên.
-$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}50,2 - 50\vert{} = 0,2\text{ V}$$
-$$\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{0,2}{50} \times 100\% = 0,4\%$$
+$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}50,2 - 50\vert{} = 0,2\text{ V} \\
+\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{0,2}{50} \times 100\% = 0,4\%$$
 *a. 0,4% 
 b. 0,1%
 c. 0,2%
@@ -100,8 +94,8 @@ c. Hiệu số giữa giá trị thực với giá trị định mức
 *d. Hiệu số giữa giá trị thực với giá trị đo được 
 
 Một Ampere kế có giới hạn đo là 20A, cấp chính xác 1%. Tìm giới hạn sai số khi đo dòng điện 5A.
-$$\Delta I_{\max} = \frac{\text{CCX} \times I_{\max}}{100\%} = \frac{1\% \times 20\text{ A}}{100\%} = 0,2\text{ A}$$
-$$\varepsilon\% = \frac{\Delta I_{\max}}{I} \times 100\% = \frac{0,2}{5} \times 100\% = 4\%$$
+$$\Delta I_{\max} = \frac{\text{CCX} \times I_{\max}}{100\%} = \frac{1\% \times 20\text{ A}}{100\%} = 0,2\text{ A} \\
+\varepsilon\% = \frac{\Delta I_{\max}}{I} \times 100\% = \frac{0,2}{5} \times 100\% = 4\%$$
 a. 5%
 b. 3%
 c. 2%
@@ -139,8 +133,8 @@ c. Có điện áp
 d. Có dòng điện
 
 Một nguồn điện áp có điện áp định mức là 50V. Dùng Volt kế có tầm đo cực đại là 100V để đo điện áp này. Kết quả đo được là 50,2V. Tìm cấp chính xác của đồng hồ đo trên biết sai số tuyệt đối cực đại là 0,2V.
-$$\text{CCX} = \frac{\Delta U_{\max}}{U_{\max}} \times 100\%$$
-$$\text{CCX} = \frac{0,2\text{ V}}{100\text{ V}} \times 100\% = 0,2\%$$
+$$\text{CCX} = \frac{\Delta U_{\max}}{U_{\max}} \times 100\% \\
+\text{CCX} = \frac{0,2\text{ V}}{100\text{ V}} \times 100\% = 0,2\%$$
 a. 0,1%
 *b. 0,2% 
 c. 0,4%
@@ -153,16 +147,16 @@ c. Đại lượng cần đo
 d. Người thực hiện phép đo
 
 Một Volt kế có sai số tầm đo ±1%, ở tầm đo 250V, giới hạn sai số ở 172V là:
-$$\Delta U_{\max} = \frac{1\% \times 250\text{ V}}{100\%} = 2,5\text{ V}$$
-$$\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{2,5}{172} \times 100\% \approx 1,45\%$$
+$$\Delta U_{\max} = \frac{1\% \times 250\text{ V}}{100\%} = 2,5\text{ V} \\
+\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{2,5}{172} \times 100\% \approx 1,45\%$$
 *a. 1,45% 
 b. 1,40%
 c. 1,50%
 d. 1,55%
 
 Sau nhiều lần đo điện áp, kết quả đo nằm trong khoảng 156 ÷ 160V. Kết quả phép đo này có thể viết lại là:
-$$U_{\text{TB}} = \frac{U_{\max} + U_{\min}}{2} = \frac{160 + 156}{2} = 158\text{ V}$$
-$$\Delta U = \frac{U_{\max} - U_{\min}}{2} = \frac{160 - 156}{2} = 2\text{ V}$$
+$$U_{\text{TB}} = \frac{U_{\max} + U_{\min}}{2} = \frac{160 + 156}{2} = 158\text{ V} \\
+\Delta U = \frac{U_{\max} - U_{\min}}{2} = \frac{160 - 156}{2} = 2\text{ V}$$
 a. U = 156 ± 4V
 b. U = 158 ± 4V
 *c. U = 158 ± 2V 
@@ -187,8 +181,8 @@ c. Tỉ số giữa sai số tuyệt đối với giá trị đo được
 d. Tỉ số giữa sai số tuyệt đối với giá trị định mức
 
 Một volt kế có giới hạn đo 250V, dùng volt kế này đo điện áp 200V thì volt kế chỉ 210V. Sai số tương đối của phép đo là:
-$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}210 - 200\vert{} = 10\text{ V}$$
-$$\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{10}{200} \times 100\% = 5\%$$
+$$\Delta U = \vert{}U_{\text{đo}} - U_{\text{thực}}\vert{} = \vert{}210 - 200\vert{} = 10\text{ V} \\
+\varepsilon\% = \frac{\Delta U}{U_{\text{thực}}} \times 100\% = \frac{10}{200} \times 100\% = 5\%$$
 a. 10V
 *b. 5% 
 c. 4%
@@ -201,16 +195,16 @@ c. Có dòng điện
 *d. Không mang năng lượng điện 
 
 Một Ampere kế có giới hạn đo là 30A, cấp chính xác 1%, khi đo đồng hồ chỉ 10A thì giá trị thực của dòng điện cần đo là:
-$$\Delta I_{\max} = \frac{\text{CCX} \times I_{\max}}{100\%} = \frac{1\% \times 30\text{ A}}{100\%} = 0,3\text{ A}$$
-$$I_{\text{thực}} = 10 \pm 0,3\text{ A} \implies 9,7\text{ A} \div 10,3\text{ A}$$
+$$\Delta I_{\max} = \frac{\text{CCX} \times I_{\max}}{100\%} = \frac{1\% \times 30\text{ A}}{100\%} = 0,3\text{ A} \\
+I_{\text{thực}} = 10 \pm 0,3\text{ A} \implies 9,7\text{ A} \div 10,3\text{ A}$$
 *a. 9,7÷10,3A 
 b. 9,3÷10,3A
 c. 9,7÷10,7A
 d. 9,7÷11A
 
 Độ nhạy của volt kế là 20KΩ/VDC, thang đo là 100VDC thì tổng đầu vào của volt kế là:
-$$R_V = S \times U_{\text{thang đo}}$$
-$$R_V = 20\text{ k}\Omega/\text{V} \times 100\text{ V} = 2000\text{ k}\Omega$$
+$$R_V = S \times U_{\text{thang đo}} \\
+R_V = 20\text{ k}\Omega/\text{V} \times 100\text{ V} = 2000\text{ k}\Omega$$
 a. 200KΩ
 b. 2KΩ
 c. 20KΩ
