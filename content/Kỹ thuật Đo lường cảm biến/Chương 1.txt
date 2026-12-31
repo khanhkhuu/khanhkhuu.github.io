@@ -17,8 +17,10 @@ c. 11,5 ÷ 12,5A
 d. 11,8 ÷ 12,2A
 
 Một Volt kế có sai số tầm đo ±2%, ở tầm đo 300V, giới hạn sai số ở 150V là:
-$$\Delta U_{max} =\frac{2\% \times 300}{100\%}=6V$$
-$$\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{6}{150} \times 100\% = 4\%$$
+$$
+\Delta U_{max} =\frac{2\% \times 300}{100\%}=6V \\
+\varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{6}{150} \times 100\% = 4\%
+$$
 a. 5%
 b. 3%
 *c. 4%
