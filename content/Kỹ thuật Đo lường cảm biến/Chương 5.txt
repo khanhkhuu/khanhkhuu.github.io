@@ -1,4 +1,5 @@
 Trên công tơ điện một pha có ghi đại lượng 600 vòng/kWh. Có nghĩa là:
+$$A = P \times t$$
 *a. Nếu phụ tải có công suất là 1000W hoạt động trong 1 giờ thì đĩa nhôm của công tơ điện sẽ quay được 600 vòng
 b. Khi mạch hoạt động trong 1 giờ thì đĩa nhôm của công tơ điện sẽ quay được 600 vòng
 c. Khi mạch hoạt động trong 1 giờ với điện áp định mức thì đĩa nhôm của công tơ điện sẽ quay được 600 vòng
@@ -29,12 +30,16 @@ c. Ampere kế
 d. Điện áp nguồn
 
 Một công tơ có ghi 1400ws/vòng được dùng để đo điện năng trên tải có công suất 2kW. Thời gian để đĩa công tơ quay được 200 vòng là:
+$$A = 1400\text{ W}\cdot\text{s/vòng} \times 200\text{ vòng} = 280\,000\text{ W}\cdot\text{s} \\
+t = \frac{A}{P} = \frac{280\,000\text{ W}\cdot\text{s}}{2000\text{ W}} = \mathbf{140\text{ s}}$$
 *a. 140s
 b. 280s
 c. Tất cả đều sai
 d. 14.000s
 
 Dùng 2 watt kế để đo công suất trong mạch 3 pha tải đối xứng, kết quả chỉ thị trên 2 watt kế là: $P_1 = 500W, P_2 = 2500W$ thì công suất tác dụng là:
+$$P = P_1 + P_2 \\
+P = 500\text{ W} + 2500\text{ W} = \mathbf{3000\text{ W}}$$
 a. 1155W ($\frac{2000}{\sqrt{3}}$Var)
 b. 3464W (2000$\sqrt{3}$Var)
 c. 2000W
@@ -47,8 +52,10 @@ b. A = U.I
 d. A = $U^2 .R.t$
 
 Khi đo phụ tải có công suất 300W người ta thấy trong 15 phút, đĩa công tơ quay được 150 vòng. Vậy hằng số công tơ sẽ là:
+$$A = P \times t = 0,3\text{ kW} \times 0,25\text{ h} = 0,075\text{ kWh} \\
+C = \frac{n}{A} = \frac{150\text{ vòng}}{0,075\text{ kWh}} = \mathbf{2000\text{ vòng/kWh}}$$
 a. 3000 vòng/kWh
-*b. 2000 vòng/kWh✓
+*b. 2000 vòng/kWh
 c. 1000 vòng/kWh
 d. 4000 vòng/kWh
 
@@ -71,6 +78,9 @@ b. Giảm gần 4 lần
 d. Tăng gần 2 lần
 
 Cho mạch đo công suất như hình vẽ, nếu biện điện áp BU có $k_{U}$ = 1000/110V và công suất đọc được trên Watt kế là 1450W thì công suất thực của phụ tải $Z_t$ là:
+$$k_U = \frac{1000}{110} \approx 9,091 \\
+P_{Z_t} = P_{\text{đọc}} \times k_U \\
+P_{Z_t} = 1450 \times \frac{1000}{110} \approx 13\,181,82\text{W} \approx \mathbf{13,18\text{kW}}$$
 @img img/chuong-5-1.png
 *a. $P_{Zt} = 13,18kW$
 b. $P_{Zt} = 13,81kW$
@@ -84,12 +94,18 @@ c. Ba điện năng kế 1 pha
 d. Tất cả đều đúng
 
 Một công tơ ghi 1200ws/vòng được dùng để đo điện năng trên tải, khi công tơ quay được 30 vòng thì điện năng mà tải đã tiêu thụ là:
+$$A = 1200\text{ W}\cdot\text{s/vòng} \times 30\text{ vòng} = 36\,000\text{ W}\cdot\text{s} \\
+A = \frac{36\,000}{3600} = \mathbf{10\text{ Wh}}$$
 a. 1/10 wh
 b. 1/40 ws
 c. 40 ws
 *d. 10 wh
 
 Một watt kế được dùng cùng với biến dòng và biến điện áp (có $K_I = 100/5 và K_U = 500/100$ ) để đo công suất trên tải. Nếu tải có điện áp là 400V; dòng điện 50A, cos φ = 1 thì công suất chỉ trên watt kế là:
+$$P_{\text{tải}} = U_{\text{tải}} \times I_{\text{tải}} \times \cos\varphi = 400\text{ V} \times 50\text{ A} \times 1 = 20\,000\text{ W} \\
+Tỉ số biến dòng: $K_I = \frac{100}{5} = 20 \\
+Tỉ số biến điện áp: $K_U = \frac{500}{100} = 5 \\
+P_W = \frac{P_{\text{tải}}}{K_I \times K_U} = \frac{20\,000}{20 \times 5} = \frac{20\,000}{100} = \mathbf{200\text{ W}}$$
 a. 500W
 b. 1000W
 *c. 200W
@@ -132,6 +148,9 @@ c. Cấu tạo cuộn dây dòng
 *d. Cấu tạo các cuộn dây áp
 
 Một công tơ có ghi 2000 vòng/kWh được dùng để đo điện năng của tải. Trong 15 phút,đĩa công tơ quay được 150 vòng thì công suất của tải là:
+$$A = \frac{n}{C} = \frac{150\text{ vòng}}{2000\text{ vòng/kWh}} = 0,075\text{ kWh} \\
+t = 15\text{ phút} = \frac{15}{60}\text{ giờ} = 0,25\text{ h} \\
+P = \frac{A}{t} = \frac{0,075\text{ kWh}}{0,25\text{ h}} = 0,3\text{ kW} = \mathbf{300\text{ W}}$$
 a. 400W
 b. 100W
 c. 200W
@@ -168,6 +187,9 @@ c. Volt kế
 d. Điện năng kế
 
 Cho mạch đo công suất như hình vẽ, nếu biến dòng điện BI có $k_I$ = 150/5A và công suất đọc được trên Watt kế là 450W thì công suất thực của phụ tải $Z_t$ là
+$$k_I = \frac{150}{5} = 30 \\
+P_{Z_t} = P_{\text{đọc}} \times k_I \\
+P_{Z_t} = 450\text{ W} \times 30 = 13\,500\text{ W} = \mathbf{13,5\text{ kW}}$$
 @img img/chuong-5-2.png
 a. $P_{Zt} = 3kW$
 b. $P_{Zt} = 15kW$
@@ -205,6 +227,9 @@ c. Một điện năng kế 3 pha 3 phần tử
 d. Ba điện năng kế 1 pha
 
 Một công tơ điện có thông số định mức là 450 vòng/kWh. Nếu trong 10 phút đĩa nhôm quay được 120 vòng thì công suất tiêu thụ sẽ là:
+$$A = \frac{n}{C} = \frac{120\text{ vòng}}{450\text{ vòng/kWh}} = \frac{4}{15}\text{ kWh} \approx 0,267\text{ kWh} \\
+t = 10\text{ phút} = \frac{10}{60}\text{ giờ} = \frac{1}{6}\text{ h} \\
+P = \frac{A}{t} = \frac{\frac{4}{15}\text{ kWh}}{\frac{1}{6}\text{ h}} = \frac{4 \times 6}{15} = \mathbf{1,6\text{ kW}}$$
 a. 26,6kW
 b. 3,75kW
 *c. 1,6kW
@@ -259,12 +284,17 @@ c. $P = \frac{I(V_2^2 - V_1^2 - V_3^2)}{2V_1}$
 d. $P = \frac{I(V_1^2 - V_2^2 - V_3^2)}{2V_1}$
 
 Một watt kế điện động có ghi: 5A – 150V – 150 vạch, nếu dùng watt kế trên để đo công suất của tải 500W thì kim của watt kế chỉ ở vạch thứ:
+$$P_{đm} = U_{đm} \times I_{đm} \times \cos\varphi_{đm} = 150 \times 5 \times 1 = 750\text{ W} \\
+C_P = \frac{P_{đm}}{\alpha_{\max}} = \frac{750\text{ W}}{150\text{ vạch}} = 5\text{ W/vạch} \\
+\alpha = \frac{P}{C_P} = \frac{500\text{ W}}{5\text{ W/vạch}} = \mathbf{100\text{ (vạch)}}$$
 a. 75
 *b. 100
 c. 50
 d. 120
 
 Dùng 2 watt kế để đo công suất trong mạch 3 pha tải đối xứng, kết quả chỉ thị trên 2 watt kế là $P_1$ = 500W, $P_2$ = 2500W thì công suất phản kháng của tải là:
+$$Q = \sqrt{3}(P_2 - P_1) \\
+Q = \sqrt{3}(2500 - 500) = 2000\sqrt{3}\text{ Var} \approx \mathbf{3464\text{ Var}}$$
 *a. 3464 Var ($2000\sqrt{3}$Var)
 b. Tất cả đều sai
 c. 1155 Var ($\frac{2000}{\sqrt{3}}$Var)
@@ -312,6 +342,10 @@ b. Tỷ lệ bậc 2 với công suất trên tải
 d. Tỷ lệ bậc 2 với điện năng tiêu thụ
 
 Một watt kế điện động có ghi: 5A – 150V – 150 vạch, nếu dùng watt kế trên để đo công suất của tải 800W. Biết tải đang hoạt động 50% công suất, số vạch chỉ trên watt kế là:
+$$P_{\text{đm}} = U_{\text{đm}} \times I_{\text{đm}} \times \cos\varphi_{\text{đm}} = 150 \times 5 \times 1 = 750\text{ W} \\
+C_P = \frac{P_{\text{đm}}}{\alpha_{\max}} = \frac{750\text{ W}}{150\text{ vạch}} = 5\text{ W/vạch} \\
+P = 50\% \times 800\text{ W} = 400\text{ W} \\
+\alpha = \frac{P}{C_P} = \frac{400\text{ W}}{5\text{ W/vạch}} = \mathbf{80\text{ vạch}}$$
 *a. 80 vạch
 b. 160 vạch
 c. 8 vạch
@@ -332,6 +366,8 @@ b. 3 Watt kế 1 pha
 d. Watt kế 1 phaWatt kế
 
 Một công tơ có thông số 1000 vòng/kWh được dùng để đo điện năng của tải có công suất 500W. Hỏi trong 30 phút thì đĩa công tơ quay được bao nhiêu vòng?
+$$A = P \times t = 0,5\text{ kW} \times 0,5\text{ h} = 0,25\text{ kWh} \\
+n = A \times C = 0,25\text{ kWh} \times 1000\text{ vòng/kWh} = \mathbf{250\text{ vòng}}$$
 *a. 250 vòng
 b. 50 vòng
 c. 100 vòng
