@@ -386,6 +386,9 @@ c. Một watt kế 1 pha
 *d. Tất cả đều đúng
 
 Một công tơ có thông số 1000 vòng/kWh được dùng để đo điện năng của tải có công suất 500W. Hỏi trong thời gian bao lâu thì đĩa công tơ quay được 50 vòng?
+$$A = \frac{N}{k} = \frac{50}{1000} = 0{,}05\text{ kWh} \\
+P = 500\text{ W} = 0{,}5\text{ kW} \\
+t = \frac{A}{P} = \frac{0{,}05}{0{,}5} = 0{,}1\text{ giờ} = 0{,}1 \times 60 = 6\text{ phút}$$
 *a. 6 phút
 b. 6 giây
 c. 36 giây
@@ -397,21 +400,25 @@ a. $P_t = P /(k_I .k_U)$
 c. $P_t = (P.k_I)/k_U$
 d. $P_t = P.(k_U / k_I)$
 
-Một công cơ có ghi 1200ws/vòng được dùng để đo điện năng trên tải, khi công tơ quay được 30 vòng thì điện năng mà tải đã tiêu thụ là:
+Một công tơ có ghi 1200ws/vòng được dùng để đo điện năng trên tải, khi công tơ quay được 30 vòng thì điện năng mà tải đã tiêu thụ là:
+$$A = N \times k = 30 \times 1200 = 36\,000\text{ Ws} \\
+A = \frac{36\,000}{3600} = 10\text{ Wh}$$
 a. 40ws
 *b. 10wh
 c. 1/10wh
 d. 1/40ws
 
-Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, I$_fs$ = 50 A, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm R$_1$, R$_2$, R$_3$?
+Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, $I_{fs} = 50\text{ }\mu\text{A}$, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm R$_1$, R$_2$, R$_3$?
 @img img/chuong-5-3.png
 a. $R_1 \approx 11,8k\Omega; R_2 \approx 50,4k\Omega; R_3 \approx 267,1k\Omega; $
 b. $R_1 \approx 10,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 267,1k\Omega; $
 c. $R_1 \approx 11,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 260,1k\Omega; $
 *d. $R_1 \approx 11,8k\Omega; R_2 \approx 51,4k\Omega; R_3 \approx 267,1k\Omega; $
 
-Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, R$_0$ = 1k$\Omega$, I$_fs$ = 50 A, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm S$_AC$, S$_DC$?
+Cho một Volt kế như hình sau. Với V$_{D(DC)}$ = 0.3V, R$_m$ = 1k$\Omega$, R$_0$ = 1k$\Omega$, $I_{fs} = 50\text{ }\mu\text{A}$, U$_1$ = 10V, U$_2$ = 50V, U$_3$ = 250V. Tìm S$_AC$, S$_DC$?
 @img img/chuong-5-3.png
+$$S_{DC} = \frac{1}{I_{fs}} = \frac{1}{50 \times 10^{-6}\text{ A}} = 20\text{ k}\Omega/\text{V} //
+S_{AC} = 0{,}45 \times S_{DC} hoặc S_{AC} = 0{,}9 \times S_{DC}$$
 a. $S_{AC} \approx 1,286k\Omega/V; S_{DC} \approx 10k\Omega/V $
 *b. $S_{AC} \approx 1,286k\Omega/V; S_{DC} \approx 20k\Omega/V $
 c. $S_{AC} \approx 2,286k\Omega/V; S_{DC} \approx 10k\Omega/V $

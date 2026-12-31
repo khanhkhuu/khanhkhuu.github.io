@@ -187,7 +187,7 @@ d. Điện cảm
 Phát biểu nào sau đây đúng khi nói về đặc điểm chung của cảm biến tiệm cận
 *a. Độ chính xác ít bị ảnh hưởng bởi bụi bẩn hay dầu mỡ
 b. Phải tiếp xúc trực tiếp mới phát hiện vật thể
-c. Hoạt động từ 20 C đến 400 C
+c. Hoạt động từ 20 độ C đến 400 độ C
 d. Phản ứng nhanh nhờ nguyên lý nhiệt động lực học
 
 Ưu điểm của cảm biến điện cảm

@@ -65,6 +65,9 @@ c. Ngăn các điện tích
 *d. Ngăn ảnh hưởng của điện trường của 2 bản lệch dọc và ngang
 
 Trên màn hình dao dộng ký, có hai dạng sóng khác nhau. Dạng sóng A có biên độ 4,5 vạch chia thẳng đứng, sóng B đo được với biên độ 2 vạch chia. Với núm điều khiển Volt/Div tại 100mV. Thì điện áp đỉnh tới đỉnh của mỗi sóng là:
+$$U_{pp} = \text{Số vạch chia thẳng đứng} \times \text{Volt/Div} \\
+U_A = 4{,}5 \times 100\text{ mV} = 450\text{ mV} \\
+U_B = 2 \times 100\text{ mV} = 200\text{ mV}$$
 @img img/chuong-6-1.png
 *a. Sóng A: U = 450mV và Sóng B: U = 200mV
 b. Sóng A: U = 450mV và Sóng B: U = 100mV
@@ -72,9 +75,12 @@ c. Sóng A: U = 250mV và Sóng B: U = 200mV
 d. Sóng A: U = 350mV và Sóng B: U = 100mV
 
 Trên màn hình dao dộng ký, có hai dạng sóng khác nhau. Dạng sóng A có biên độ 4,5 vạch chia thẳng đứng, sóng B đo được với biên độ 2 vạch chia. Với núm điều khiển Volt/Div tại 50mV. Thì điện áp đỉnh tới đỉnh của mỗi sóng là
+$$U_{pp} = \text{Số vạch chia thẳng đứng} \times \text{Volt/Div} //
+Sóng A ($4{,}5\text{ vạch}$): $U_A = 4{,}5 \times 50\text{ mV} = \mathbf{225\text{ mV}} //
+Sóng B ($2\text{ vạch}$): $U_B = 2 \times 50\text{ mV} = \mathbf{100\text{ mV}}$
 @img img/chuong-6-2.png
 a. Sóng A: U = 50mV và Sóng B: U = 20mV
-*b. Sóng A: U = 25mV và Sóng B: U = 10mV
+*b. Sóng A: U = 225mV và Sóng B: U = 100mV
 c. Sóng A: U = 90mV và Sóng B: U = 40mV
 d. Sóng A: U = 45mV và Sóng B: U = 20mV
 
@@ -140,6 +146,8 @@ c. 0,2 ÷ 0,5 mm/V
 *d. 0,3 ÷ 0,5 mm/V
 
 Tần số là bao nhiêu với giá trị Time/Div là 0,5ms
+$$T = 8 \times 0{,}5\text{ ms} = 4\text{ ms} = 0{,}004\text{ s} \\
+f = \frac{1}{T} = \frac{1}{0{,}004\text{ s}} = \mathbf{250\text{ Hz}}$$
 @img img/chuong-6-3.png
 a. 200Hz
 b. 25Hz
@@ -293,6 +301,9 @@ c. Khóa $S_1$ bật sang vị trí AC, tín hiệu AC được đưa vào máy 
 d. Khóa $S_1$ bật sang vị trí AC, tín hiệu AC và DC đều được đưa vào máy đo
 
 Trên màn hình dao dộng ký, có hai dạng sóng khác nhau. Dạng sóng A có biên độ 4,5 vạch chia thẳng đứng, sóng B đo được với biên độ 2 vạch chia. Với núm điều khiển Volt/Div tại 20mV. Thì điện áp đỉnh tới đỉnh của mỗi sóng là:
+$$U_{pp} = \text{Số vạch chia thẳng đứng} \times \text{Volt/Div} \\
+U_A = 4{,}5 \times 20\text{ mV} = 90\text{ mV} \\
+U_B = 2 \times 20\text{ mV} = 40\text{ mV}$ 
 @img img/chuong-6-5.png
 a. Sóng A: U = 60mV và Sóng B: U = 20mV
 *b. Sóng A: U = 90mV và Sóng B: U = 40mV

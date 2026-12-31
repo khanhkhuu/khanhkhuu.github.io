@@ -71,6 +71,15 @@ b. 1968
 d. 1973
 
 Tính áp suất không khí tại độ cao 8,2km so với mực nước biển
+-- Trong tầng đối lưu ($h \le 11\text{ km}$), áp suất khí quyển theo độ cao được tính bằng công thức khí áp chuẩn (ISA):
+$$P = P_0 \left(1 - \frac{L \cdot h}{T_0}\right)^{\frac{g \cdot M}{R \cdot L}}$$
+-- Với các thông số chuẩn:
+$$P_0 = 101\,325\text{ Pa} \\
+T_0 = 288{,}15\text{ K} \\
+L = 0{,}0065\text{ K/m} \\
+h = 8\,200\text{ m}$$
+Số mũ $\dfrac{g \cdot M}{R \cdot L} \approx 5{,}25588$
+$$P \approx 101\,325 \left(1 - \frac{0{,}0065 \times 8200}{288{,}15}\right)^{5{,}25588} \approx 34{,}6 \times 10^3\text{ Pa}$$
 *a. 34583 Pa
 b. 34385 Pa
 c. 34358 Pa

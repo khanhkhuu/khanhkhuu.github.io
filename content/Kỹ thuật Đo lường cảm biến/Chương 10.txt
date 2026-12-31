@@ -11,6 +11,10 @@ c. Sử dụng cảm biến quang để phát hiện tốc độ
 d. Sử dụng cảm biến áp suất để đo tốc độ
 
 0101 của mã Gray tương ứng với số nào của mã nhị phân?
+$$B_3 = 0 (\text{giữ nguyên})\\
+B_2 = 0 \oplus 1 = 1 \\
+B_1 = 1 \oplus 0 = 1 \\
+B_0 = 1 \oplus 1 = 0$$
 a. 0100
 b. 0101
 *c. 0110 
@@ -125,6 +129,10 @@ c. Cảm biến ánh sáng
 *d. Cảm biến từ trường 
 
 0111 của mã Gray tương ứng với số nào cũa mã thập phân?
+$$B_3 = 0 (\text{giữ nguyên})\\
+B_2 = 0 \oplus 1 = 1 \\
+B_1 = 1 \oplus 1 = 0 \\
+B_0 = 0 \oplus 1 = 1$$
 a. 4
 b. 3
 c. 6
@@ -197,12 +205,18 @@ c. 0111
 d. 0101
 
 0111 của mã nhị phân là ..... trong mã Gray
+$$G_3 = 0 \text{ (giữ nguyên)} \\
+G_2 = 0 \oplus 1 = 1 \\
+G_1 = 1 \oplus 1 = 0 \\
+G_0 = 1 \oplus 1 = 0$$
 *a. 0100 
 b. 0110
 c. 0011
 d. 0101
 
-Đĩa mã hóa rãnh đơn có 20 lỗ được dùng để đo tốc độ động cơ, trong 6 giây đĩa quay được 100 vòng. Tốc độ quay của động cơ là:
+Đĩa mã hóa rãnh đơn có 20 lỗ được dùng để đo tốc độ động cơ, trong 6 giây đĩa quay được 100 lỗ. Tốc độ quay của động cơ là:
+$$N_{\text{vòng}} = \frac{100\text{ lỗ}}{20\text{ lỗ/vòng}} = 5\text{ vòng} \\
+n = \frac{5\text{ vòng}}{6\text{ s}} \times 60\text{ s/phút} = \mathbf{50\text{ vòng/phút}}$$
 a. 500 vòng/phút
 *b. 50 vòng/phút 
 c. 150 vòng/phút
@@ -276,6 +290,11 @@ c. Đĩa mã hóa tuyệt đối dạng mã nhị phân có thể kết nối th
 *d. Đĩa mã hóa tuyệt đối dạng mã nhị phân 3 bit có 10 vị trí khác nhau trên vòng tròn 
 
 Số 5 trong mã Gray tương ứng:
+-- Số $5$ ở dạng nhị phân 4 bit là 0101.
+$$G_3 = 0 \\
+G_2 = 0 \oplus 1 = 1 \\
+G_1 = 1 \oplus 0 = 1 \\
+G_0 = 0 \oplus 1 = 1$$
 a. 0101
 b. 0110
 c. 0100
