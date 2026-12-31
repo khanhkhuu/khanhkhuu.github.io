@@ -5,7 +5,7 @@ c. 3 cấp
 d. 2 cấp
 
 Một Ampere kế có giới hạn đo là 20A, cấp chính xác 1,5%. Tìm khoảng giá trị thực của dòng điện cần đo khi Ampere kế chỉ 12A.
-*a. 11,7 ÷ 12,3A  ($\Delta I_{max}=\frac{CCX \times I_{max}}{100\%}=\frac{1,5\%\times 20}{100\%}=0.3A \implies I_{thực}=12\pm 0,3A \implies 11,7A \div 12,3A$)
+*a. 11,7 ÷ 12,3A  ($\Delta I_{max}=\frac{CCX \times I_{max}}{100\%}=\frac{1,5\%\times 20}{100\%}=0.3A \implies I_{thực}=12\pm 0,3A$)
 b. 11,6 ÷ 12,4A
 c. 11,5 ÷ 12,5A
 d. 11,8 ÷ 12,2A
@@ -13,11 +13,11 @@ d. 11,8 ÷ 12,2A
 Một Volt kế có sai số tầm đo ±2%, ở tầm đo 300V, giới hạn sai số ở 150V là:
 a. 5%
 b. 3%
-*c. 4%
+*c. 4% ($\Delta U_{max} =\frac{2\% \times 300}{100\%}=6V , \varepsilon\% = \frac{\Delta U_{\max}}{U} \times 100\% = \frac{6}{150} \times 100\% = 4\%$)
 d. 2,5%
 
 Khi đo điện áp xoay chiều 220V với dụng cụ đo có sai số tương đối 1,5% thì sai số tuyệt đối lớn nhất có thể có với dụng cụ đo là:
-*a. 3,3V
+*a. 3,3V ($\Delta U_{\max} = \frac{\varepsilon\% \times U}{100\%} = \frac{1,5\% \times 220\text{ V}}{100\%} = 3,3\text{ V}$)
 b. 2,2V
 c. 10V
 d. 1,1V
