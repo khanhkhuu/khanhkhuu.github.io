@@ -23,10 +23,10 @@ c. 10V
 d. 1,1V
 
 Một điện trở có thông số R = 330Ω ± 5%. Khoảng giá trị của điện trở này là:
-a. 325 ÷ 335A
-b. 323,5 ÷ 337,5A
-c. 328,5 ÷ 331,5A
-*d. 313,5 ÷ 346,5A 
+a. 325 ÷ 335 ohm
+b. 323,5 ÷ 337,5 ohm
+c. 328,5 ÷ 331,5 ohm
+*d. 313,5 ÷ 346,5 ohm ($\Delta R = \frac{5\% \times 330\ \Omega}{100\%} = 16,5\ \Omega \implies R_{\min} = 330 - 16,5 = 313,5\ \Omega ; R_{\max} = 330 + 16,5 = 346,5\ \Omega$)
 
 Một Volt kế có giới hạn đo 250V, dùng Volt kế này đo điện áp 150V thì Volt kế chỉ 156V. Tính sai số tương đối của phép đo.
 a. 5%
