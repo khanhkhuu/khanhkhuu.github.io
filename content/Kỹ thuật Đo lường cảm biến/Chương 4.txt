@@ -451,8 +451,11 @@ c. $C = \frac{R\sqrt{3}}{2\pi f}$
 *d. $C = \frac{\sqrt{3}}{2\pi fR}$
 
 Mắc 3 cuộn dây $L_1 = 10mH, L_2 = 8,2mH, L_3 = 5,6mH$ song song. Điện cảm tương đương của 3 cuộn dây là:
+$$\frac{1}{L_{tđ}} = \frac{1}{L_1} + \frac{1}{L_2} + \frac{1}{L_3} \\
+\frac{1}{L_{tđ}} = \frac{1}{10} + \frac{1}{8,2} + \frac{1}{5,6} \\
+\implies L_{tđ} = \frac{1}{0,40052} \approx 2,496\text{ mH} \approx \mathbf{2,49\text{ mH}}$$
 a. 249mH
-*b. 2,49mH✓
+*b. 2,49mH
 c. 0,249mH
 d. 24,9mH
 
@@ -481,6 +484,9 @@ c. Rất lớn
 *d. Rất nhỏ
 
 Dung lượng của tụ điện có mã 332J là:
+-- 2 chữ số đầu (33): Là hai chữ số có nghĩa
+-- Chữ số thứ ba (2): Là số chữ số 0 thêm vào sau (hệ số nhân $10^2$). Đơn vị mặc định của mã tụ 3 số là picofarad (pF)
+-- Chữ cái cuối (J): Ký hiệu sai số (dung sai) của tụ điện: J: $\pm 5\%$, K là $\pm 10\%$, M là $\pm 20\%$
 a. $332\mu\text{F}$ ± 5%
 b. 0,33nF ± 10%
 c. 3,3mF ± 10%
