@@ -40,8 +40,8 @@ c. SF6 CB
 d. VCB
 
 MCB (Miniature Circuit Breaker) đặc tuyến bảo vệ có đặc điểm:
-a. Cơ cấu nhiệt cố định, cơ cấu từ cố định
-*b. Cơ cấu nhiệt cố định, cơ cấu từ điều chỉnh
+*a. Cơ cấu nhiệt cố định, cơ cấu từ cố định
+b. Cơ cấu nhiệt cố định, cơ cấu từ điều chỉnh
 c. Cơ cấu từ cố định, cơ cấu nhiệt điều chỉnh
 d. Cơ cấu từ và nhiệt đều cố định
 
@@ -106,10 +106,11 @@ c. 70mm²
 d. 95mm²
 
 Trạm biến áp 400 kVA, 22/0.4kV, cơ cấu đo đếm điện năng đặt phía hạ thế, biến dòng đo lường hạ thế (CT) có tỉ số biến hợp lý:
+$$I_{\text{đm}} = \frac{400}{\sqrt{3} \times 0{,}4} \approx 577{,}4\text{ A}$$
 a. 40/5
 b. 15 /5
-*c. 400/5
-d. 600/5
+c. 400/5
+*d. 600/5
 
 IP là chữ viết tắt:
 a. Indicator Protection
@@ -118,15 +119,15 @@ c. International Protection
 *d. Ingress Protection & International Protection
 
 Mạng điện dân dụng, loại MCB 2 cực được sử dụng:
-*a. Do có 2 dây L và N
-b. Nâng cao độ an toàn
+a. Do có 2 dây L và N
+*b. Nâng cao độ an toàn
 c. Theo yêu cầu của chủ đầu tư
 d. Dễ mua loại 2 cực hơn 1 cực
 
 Phụ tải hộ tiêu thụ loại 1 có Smax = 700kVA, chọn số lượng và dung lượng máy biến áp phù hợp theo tiêu chuẩn IEC:
-a. 2x560kVA
+*a. 2x560kVA
 b. 2x700kVA
-*c. 2x350kVA
+c. 2x350kVA
 d. 1x750kVA
 
 Dung lượng máy biến áp cung cấp cho phụ tải loại 3, được chọn theo biểu thức:
@@ -149,9 +150,9 @@ d. Chôn trong đất
 
 Số lượng MBA trong TBA cung cấp cho hộ loại 1:
 a. n = 3
-*b. n >= 1
+b. n >= 1
 c. n = 4
-d. n >= 2
+*d. n >= 2
 
 Trong mạng phân phối có nguồn dự phòng, nguồn dự phòng được ưutiên cấp điện cho:
 a. Hệ thống bơm nước sinh hoạt
@@ -162,8 +163,8 @@ c. Hệ thống thang máy
 Trên sơ đồ trạm biến áp có ghi thông số: (15) 22 (+-) 2x2.5%/0.4kV, cho biết thông tin:
 a. MBA có 3 đầu phân áp, đầu phân áp đặt ở phía hạ áp
 b. MBA có 3 đầu phân áp, đầu phân áp đặt ở phía hạ áp
-c. MBA có 5 đầu phân áp, đầu phân áp đặt ở phía cao áp
-*d. MBA có 2 đầu phân áp, đầu phân áp đặt ở phía cao áp
+*c. MBA có 5 đầu phân áp, đầu phân áp đặt ở phía cao áp
+d. MBA có 2 đầu phân áp, đầu phân áp đặt ở phía cao áp
 
 Nguyên tắc thông dụng nhất để đảm bảo tính chọn lọc là:
 *a. Phối hợp theo nguyên tắc thời gian

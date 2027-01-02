@@ -1,0 +1,74 @@
+Xét mạng phân phối 22kV có sơ đồ trình bày ở Hình
+@img images/trac-nghiem-cung-cap-dien-va-ky-thuat-chieu-sang-1.png
+*a. S12 = (800 + j700) kVA
+b. S01 = (2800 + j2100) kVA
+c. S01 = (1000 + j700) kVA
+d. S12 = (3800 a+ j2800) kVA
+
+Đường dây trung thế trên không, loại dây phổ biến sử dụng:
+a. Cáp đồng, có giáp thép bảo vệ
+b. Cáp đồng, có giáp nhôm bảo vệ
+*c. Cáp nhôm lõi thép As
+d. Dây đồng trần
+
+Trên bản vẽ thiết kế có ghi Busway 2500A 4P (Cu) + PE (ENCLOUSE, AL) phát biểu nào sau đây KHÔNG chính xác:
+*a. Sử dụng lõi Subway để làm dây PE
+b. Tiết diện dây PE bằng dây pha
+c. Sử dụng thanh đồng làm dây pha
+d. Mỗi dây pha dòng định mưc là 2500A
+
+Xét mạng phân phối 22kV có sơ đồ trình bày ở Hình
+@img images/trac-nghiem-cung-cap-dien-va-ky-thuat-chieu-sang-2.png
+a. 3
+b. 1
+*c. 2   
+d. 0
+
+3 máy biến áp 1 pha (12.7kV/0.23kV) ghép lại để tạo ra hệ thống hạ thế 3P-4W, có điện áp:
+a. Pha với trung tính 230V, pha với pha 380V (Ud 380V).
+b. Pha với trung tính 230V, pha với pha 0V (Ud 0V)
+*c. Pha với trung tính 230V, pha với pha 400V (Ud 400V)
+d. Pha với trung tính 127V, pha với pha 230V (Ud 230V).
+
+Cho trạm biến áp S=2000kVA, có công suất và điện năng tại các thời điểm như bảng bên dưới, công suất đẳng trị khi non tải của MBA:
+@img images/trac-nghiem-cung-cap-dien-va-ky-thuat-chieu-sang-2a.png
+*a.Sđt1 = 1417kVA
+b.Sđt1 = 1875kVA
+c.Sđt2 = 2000kVA
+d.Sđt2 = 2500kVA
+
+Các thành phần chính bên trong tủ điện chính KHÔNG bao gồm:
+a.Thiết bị đóng cắt
+b.Đồng hồ Multimeter, đèn báo pha
+*c.Tủ phân phối phụ
+d.Thanh cái và thiết bị đóng cắt
+
+Dòng điện định mức ở phía trung áp của MBA 3 pha 22/0.4kV-250 kVA là: 
+a.I= 250000/(3 x 0.4) (A)
+b.I = 250/[sqrt(3) x 0.4] (A)
+c.I = 250000/(sqrt(3) x 2200) (A)
+*d.I = 250/(sqrt(3) x 22) (A)
+
+Tổn thất điện năng do tiêu tán trên đường dây, trong MBA, trong các thiết bị điện được gọi là tổn thất gì?
+a.Tổn hao đồng
+b.Tổn thất phi kỹ thuật
+*c.Tổn thất kỹ thuật
+d.Tổn thất kinh doanh.
+
+Xu hướng phát triển các loại trạm biến áp trong tương lai tại các đô thị lớn: 
+a.Tăng số lượng trạm hợp bộ, tăng số lượng trạm treo
+*b.Tăng số lượng trạm hợp bộ, giảm số lượng trạm treo
+c.Giảm số lượng trạm tích hợp, trạm kín, trạm giàn
+d.Giảm số lượng trạm Kios, giảm số lượng trạm giàn
+
+Ưu điểm của sơ đồ phân nhánh hình tia mạng điện hạ thế:
+*a.Chỉ gây mất điện khi mạch nhánh bị sự cố.
+b.Phức tạp trong vận hành
+c.Tiết diện dây dẫn bằng nhau cho đến cuối mạch
+d.Khi mất điện tại tủ điện chính sẽ mất điện toàn bộ nhà máy
+
+Cho sơ đồ dây có phụ tải tập trung, có U=22kV, r=0,2 Ohm/km, x0=0,4Ohm/km, Tmax=3000 giờ. Tổn thất công suất trên đường dây tải phụ là:
+a.630 W
+*b. 465W
+c.1.421 W
+d. 1.163 W
