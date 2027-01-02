@@ -117,3 +117,62 @@ b. Ingress Protection
 c. International Protection
 *d. Ingress Protection & International Protection
 
+Mạng điện dân dụng, loại MCB 2 cực được sử dụng:
+*a. Do có 2 dây L và N
+b. Nâng cao độ an toàn
+c. Theo yêu cầu của chủ đầu tư
+d. Dễ mua loại 2 cực hơn 1 cực
+
+Phụ tải hộ tiêu thụ loại 1 có Smax = 700kVA, chọn số lượng và dung lượng máy biến áp phù hợp theo tiêu chuẩn IEC:
+a. 2x560kVA
+b. 2x700kVA
+*c. 2x350kVA
+d. 1x750kVA
+
+Dung lượng máy biến áp cung cấp cho phụ tải loại 3, được chọn theo biểu thức:
+a. 2
+*b. 4
+c. 3
+d. 1
+
+Tiêu chuẩn tủ điện hạ thế:
+*a. IEC 61439-1
+b. IEC 60947-2
+c. IEC 62271-200
+d. IEC 60898
+
+Theo tiêu chuẩn IEC, cách đi dây/cáp E/F là:
+*a. Đi trong máng cáp
+b. Đi trong tường
+c. Đi trong hào
+d. Chôn trong đất
+
+Số lượng MBA trong TBA cung cấp cho hộ loại 1:
+a. n = 3
+*b. n >= 1
+c. n = 4
+d. n >= 2
+
+Trong mạng phân phối có nguồn dự phòng, nguồn dự phòng được ưutiên cấp điện cho:
+a. Hệ thống bơm nước sinh hoạt
+b. Hệ thống chiếu sáng làm việc
+c. Hệ thống thang máy
+*d. Hệ thống bơm chữa cháy, hệ thống báo cháy, thoát hiểm
+
+Trên sơ đồ trạm biến áp có ghi thông số: (15) 22 (+-) 2x2.5%/0.4kV, cho biết thông tin:
+a. MBA có 3 đầu phân áp, đầu phân áp đặt ở phía hạ áp
+b. MBA có 3 đầu phân áp, đầu phân áp đặt ở phía hạ áp
+c. MBA có 5 đầu phân áp, đầu phân áp đặt ở phía cao áp
+*d. MBA có 2 đầu phân áp, đầu phân áp đặt ở phía cao áp
+
+Nguyên tắc thông dụng nhất để đảm bảo tính chọn lọc là:
+*a. Phối hợp theo nguyên tắc thời gian
+b. Phối hợp theo nguyên tắc dòng điện
+c. Phối hợp theo nguyên tắc tác động trước sau
+d. Phối hợp theo nguyên tắc hỗn hợp dòng điện/thời gian
+
+Loại dây/cáp hạ áp sử dụng phổ biến trong lưới phân phối hạ áp điện lực 3 pha ngoài trời có mã hiệu:
+a. AC
+*b. LV-ABC
+c. Duplex
+d. As
