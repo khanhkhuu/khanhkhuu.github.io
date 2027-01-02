@@ -1,0 +1,85 @@
+Câu 1: Khi máy biến dòng CT đang có dòng sơ cấp, điều nào sau đây cần tránh?
+a. Đấu ampe kế phù hợp vào thứ cấp CT
+*b. Hở mạch cuộn thứ cấp CT
+c. Nối ngắn mạch tạm thời thứ cấp CT khi cần thao tác an toàn
+d. Chọn tỷ số CT theo dòng tải
+
+Câu 2: Hệ số quá tải của MBA sản xuất theo tiêu chuẩn IEC là:
+a. 1.5
+b. 1.2
+c. 1.4
+*d. 1.3
+
+Câu 3: Dòng phát nóng cho phép Iz của cáp/dây dẫn là:
+a. Dòng làm việc lâu dài cho phép đã hiệu chỉnh theo điều kiện lắp đặt qui định của nhà chế tạo
+*b. Dòng làm việc lâu dài cho phép đã hiệu chỉnh theo điều kiện lắp đặt thực tế
+c. Tất cả đều sai
+d. Dòng làm việc lâu dài cho phép trong điều kiện lắp đặt thực tế
+
+Câu 4: Cho biết hình bên dưới là thiết bị gì của lưới phân phối:
+@img images/Screenshot 2027-01-02 0933231.png
+*a. Máy cắt chân không VCB
+b. Máy cắt dầu
+c. Máy cắt Recloser
+d. Máy cắt có tải LBS
+
+Câu 10: Cho biết r0, x0 là điện trở và điện kháng trên một đơn vị chiều dài đường dây (Ω/m); IB (A) là dòng điện chạy trên dây dẫn có chiều dài L (m). Tải có hệ số công suất là 𝐜𝐨𝐬𝛗. Tổn thất điện áp trên đường dây 3 pha như sau:
+a. $Delta U=\sqrt{3}.I_B.L.(r_0.cos\varphi+x_0.sin\varphi)$
+b. $Delta U=3.I_B.L.(r_0.cos\varphi+x_0.sin\varphi)$
+*c. $Delta U=I_B.L.(r_0.cos\varphi+x_0.sin\varphi)$
+d. $Delta U=\sqrt{3}.I_B.L.(r_0.sin\varphi+x_0.cos\varphi)$
+
+Câu 14: Biện pháp bù tập trung thực hiện tại:
+*a. Thanh cái hạ áp tủ phân phối chính
+b. Động cơ công suất lớn
+c. Tủ phân phối phụ
+d. Tủ phân phối nhóm tải
+
+Câu 16: RCD/ELCB chủ yếu phát hiện và bảo vệ theo đại lượng nào?
+a. Công suất phản kháng của tụ bù
+b. Quang thông của bóng đèn
+*c. Dòng điện rò / chênh lệch dòng đi và về
+d. Tần số sóng hài bậc 5
+
+Câu 23: Theo thông tư TT 39/2015 của Bộ Công Thương về lưới điện phân phối, lưới trung thế là lưới có cấp điện áp:
+a. Từ 35 kV trở xuống
+*b. Từ 1 kV đến 35 kV
+c. Từ 1 kV đến 22 kV
+d. Bằng và lớn hơn 1 kV đến 22 kV
+
+Câu 25: Ở điều kiện làm việc bình thường của MBA theo IEC, quá tải sự cố của MBA:
+a. Không phụ thuộc vào phụ tải trước sự cố của MBA
+*b. Phụ thuộc đồ thị phụ tải, nhiệt độ môi trường xung quanh và sự non tải lúc thấp điểm trong ngày, tuần, tháng, mùa
+c. Phụ thuộc vào phụ tải trước khi sự cố xảy ra
+d. Phụ thuộc vào tuổi thọ MBA
+
+Câu 26: Phương pháp chọn dây dẫn nào dưới đây áp dụng cho lưới điện có công suất nhỏ, T$_{max}$ thấp:
+a. Phương pháp chọn dây/cáp theo dòng điện phát nóng
+b. Phương pháp chọn dây/cáp theo tổn thất điện áp
+*c. Phương pháp chọn dây/cáp theo khối lượng kim loại màu cực tiểu
+d. Phương pháp chọn dây/cáp theo mật độ dòng kinh tế
+
+Câu 27: Bộ tụ bù 3 pha, đấu tam giác, có dung lượng Qbù = 40 kVAr, điện áp dây 400V, chọn MCCB có dòng định mức thích hợp:
+a. 90 A 
+b. 60 A 
+c. 40 A
+*d. 100 A
+
+Câu 28: Phương pháp chọn dây dẫn nào sau đây áp dụng cho lưới điện truyền tải, công suất lớn:
+a. Phương pháp chọn dây/cáp theo dòng điện phát nóng
+*b. Phương pháp chọn dây/cáp theo mật độ dòng điện không đổi
+c. Phương pháp chọn dây/cáp theo tổn thất điện áp
+d. Phương pháp chọn dây/cáp theo khối lượng kim loại màu cực tiểu
+
+Câu 29: Hệ thống cơ - điện (M & E) trong tòa nhà bao gồm những hệ thống, phát biểu nào SAI:
+a. Power Electrical System, Lighting System, Grounding System, HVAC
+b. Power Electrical System, Lightning Protection System, Grounding System, HVAC
+*c. Power Electrical System, Lighting System, Grounding System, HVDC
+d. ELV, Lighting Protection System, Grounding System, HVAC
+
+Câu 30: Thiết bị chính bảo vệ quá tải phía hạ áp của máy biến áp 22/0.4kV:
+a. FCO 
+b. VCB 
+*c. MCCB
+d. RCD
+
