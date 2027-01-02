@@ -565,3 +565,184 @@ Dòng $I_2$ thay đổi như thế nào khi đặt tụ bù $200\text{ kVAr}$ t�
 b. Giảm xuống
 c. Tăng lên
 d. Không xác định
+
+Biện pháp kĩ thuật để nâng cao hệ số công suất, phát biểu nào SAI:
+a. Sử dụng tụ bù công suất phản Kháng
+b. Sử dụng máy bù đồng Bộ
+*c. Phạt khi tải có hệ số công suất thấp
+d. Giảm dòng điện đi trên dây dẫn
+
+Hình bên dưới là kiểu đi của phương pháp lắp đặt:
+@img images/Screenshot 2027-01-02 093323.png
+a. Cáp trong nhà xưởng
+*b. Busway trong nhà cao tầng
+c. Busway trong nhà xưởng
+d. Cáp trong nhà cao tầng
+
+Trong hệ thống cung cấp điện của tòa nhà. Busway được sử dụng chủ yếu cho:
+*a. Trục phân phối xuyên tầng riser
+b. Trục phân phối phụ
+c. Trục phân phối chiếu sáng từng phòng
+d. Trục phân phối từ máy biến áp đến tủ điện chính 
+
+Tủ điện trung thế gồm 3 ngăn lộ như hình bên dưới, hãy chọn tiết diện đoạn cáp ngầm trung thế hợp lý cấp điện cho MBA có S=1000kVA. Cho biết công suất ngắn mạch tại vị trí đấu nối cáp ngầm trung thế của MBA vào thanh cái trung thế là Ssc = 303 MVA, thời gian dòng điện ngắn mạch chạy qua cáp trung thế là t = 0.3s và chiều dài đoạn cáp ngầm bằng đồng, cách điện XLPE cấp điện cho MBA là 81.1m.
+$$I_{sc} = \frac{S_{sc}}{\sqrt{3}\,U} = \frac{303}{\sqrt{3} \times 22} \approx 7{,}95\text{ kA} = 7\,950\text{ A} \\
+F_{\min} = \frac{I_{sc}\sqrt{t}}{k} = \frac{7\,950 \times \sqrt{0{,}3}}{143} \approx 30{,}45\text{ mm}^2$$
+a. Cáp ngầm trung thế dài 81.1m và có tiết diện 50mm2 với Ssc = 303MVA
+b. Cáp ngầm trung thế dài 81.1m và có tiết diện 25mm2 với Ssc = 303MVA
+*c. Cáp ngầm trung thế dài 81.1m và có tiết diện 35mm2 với Ssc = 303MVA
+d. Cáp ngầm trung thế dài 81.1m và có tiết diện 70mm2 với Ssc = 303MVA
+
+Việc xác định nhu cầu phụ tải điện nhằm mục đích gì?
+a. Lựa chọn và kiểm tra máy biến áp và các chỉ tiêu kinh kế-kỹ thuật
+*b. Lựa chọn và kiểm tra máy biến áp, thiết bị đóng cắt, dây dẫ và các phần tử mang điện một cách hợp lý
+c. Lựa chọn và kiểm tra dây dẫn và các chỉ tiêu kinh tế-kỹ thuật 
+d. Lựa chọn và kiểm tra thiết bị bảo vệ relay và các chỉ tiêu kinh tế-kỹ thuật 
+
+Cho sơ đồ lưới điện phân phối như Hình, động cơ M có công suất P = 23 HP. Đường dây 3 pha cấp điện cho động cơ có chiều dài L = 87 m. Hãy chọn CB2 và cáp cấp điện cho động cơ hợp lý? Cho biết 1HP = 0.75kW.
+$$P = 23\text{ HP} \times 0{,}75\text{ kW/HP} = 17{,}25\text{ kW} \\
+I_{dm} = \frac{P}{\sqrt{3}\,U_d\cos\varphi} = \frac{17\,250}{\sqrt{3} \times 400 \times 0{,}8} \approx 31{,}1\text{ A}$$
+-- Với dòng định mức khoảng $31{,}1\text{ A}$ và tải động cơ 3 pha trên thanh cái phân phối hạ thế (cần khả năng cắt cao như 36 kA), MCCB 32A-36kA, cáp 3x16mm² dài 87m là đáp án phù hợp nhất trong các lựa chọn cho sẵn
+@img images/Gemini_Generated_Image_ba7c5a6329e4ce93.png
+*a. MCCB 32A-36kA, cáp 3x16mm2 dài 87m
+b. MCCB 45A, cáp 2x5.5mm2 dài 87m
+c. MCB 40A-15kA, cáp 2x14mm2 dài 87m
+d. MCB 32A-15kA, cáp 3x8mm2 dài 87m 
+
+Dòng điện cho phép trên dây dẫn/cáp I$_Z$ trong mọi trường hợp phải:
+a. Dòng điện định mức của CB > I$_Z$
+b. Dòng điện tải < I$_Z$ < Dòng điện định mức của CB 
+c. Dòng điện định mức của CB < Dòng điện tải < I$_Z$ 
+*d. Dòng điện tải < Dòng điện định mức của CB < I$_Z$ 
+
+Cho biết r0, x0 điện trở và điện kháng trên một đơn vị chiều dài đường dây (Ohm/m), I$_B$(A) là dòng điện chạy trên dây dẫn có chiều dài L (m). Tải có hệ số công suất là cos-phi. Dây pha và dây trung tính có tiết diện bằng nhau, tổn thất điện áp trên đường dây 1 pha - trung tính như sau:
+a. $\Delta U = \sqrt{3}I_B.(R.cos\varphi + X.sin\varphi)L$
+*b. $\Delta U = 2I_B.(r_0.cos\varphi + x_0.sin\varphi).L$
+c. $\Delta U = \sqrt{2}I_B.(r_0.cos\varphi + x_0.sin\varphi).L$
+d. $\Delta U = \sqrt{3}I_B.(r_0.cos\varphi + x_0.sin\varphi).L$
+
+Chức năng chính của LA/thiết bị chống sét trong mạng phân phối là:
+a. Đo công suất tác dụng 
+b. Bù hệ số công suất cos$\varphi$
+*c. Giới hạn quá điện áp do sét hoặc thao tác để bảo vệ cách điện thiết bị 
+d. Cắt dòng tải định mức hằng ngày 
+
+Loại đèn nào dưới đây là đèn phóng điện hạ áp:
+*a. Đèn huỳnh quang
+b. Đèn hơi thủy ngân
+c. Đèn Metal Halide 
+d. Đèn Halogen
+
+Tổng trở Z của đường dây phân phối hạ thế, tiết diện dây nhỏ hơn 50mm$^2$ phụ thuộc chủ yếu:
+a. Điện trở R và điện dung C 
+b. Điện cảm L 
+*c. Điện trở R
+d. Điện dung C và cảm kháng X 
+
+Khi máy biến dòng CT đang có dòng điện sơ cấp, điều nào sau đây cần tránh? 
+a. Nối ngắn mạch tạm thời thứ cấp CT khi cần thao tác an toàn 
+b. Chọn tỷ số CT theo dòng tải 
+*c. Hở mạch cuộn thứ cấp CT 
+d. Đấu ampe kế phù hợp vào thứ cấp CT 
+
+Dòng Ics là:
+a. Dòng điện định mức của CB 
+b. Dòng điện tác động quá tải của CB 
+*c. Dòng cắt ngắn mạch thao tác của CB 
+d. Dòng điện tác động ngắn mạch của CB 
+
+CB hạ thế có vai trò cơ bản: 
+c. Bảo vệ chống dòng ngắn mạch 
+b. Bảo vệ chống thấp áp, quá áp 
+c. Bảo vệ chống dòng quá tải 
+*d. Thiết bị đóng cắt khi có tải, không tải và sự cố 
+
+Trong sơ đồ bên dưới gồm nguồn chính và máy phát dự phòng, máy phát dự phòng ưu tiên cấp điện cho:
+@img images/Gemini_Generated_Image_f6f6341ec96eba55.png
+a. Toàn bộ tải A và toàn bộ tải B 
+b. Toàn bộ tải B và 1 phần tải A 
+*c. Tải A 
+d. Tải B 
+
+Tổng trở Z của đường dây hạ thế tiết diện 16mm2 có thể tính gần đúng ở chế độ xác lập gồm các thành phần:
+a. $Z = R^2 + X^2$
+*b. $Z = R$
+c. $Z = X$
+d. $Z = R - jX$
+
+Cho trạm biến áp có S$_{MBA}$=250kVA, dòng ngắn mạch tại thanh cái gắn CB tổng dàn tụ Isc = 10kA, bộ tụ bù có Q$_{bù}$=100kVAr. Chọn thiết bị bảo vệ cho bộ tụ bù:
+a. MCCB 250A - 85kA 
+b. ACB 630A - 42kA 
+*c. MCCB 250A - 18kA 
+d. MCB 150A - 9kA 
+
+Thiết bị dính bảo vệ quá tải phía hạ áp của máy biến áp 22/0.4kV:
+*a. MCCB 
+b. RCD 
+c. FCO 
+d. VCB 
+
+Nội dung nghiên cứu môn học cung cấp điện từ cấp điện áp bao nhiêu?
+*a. từ 22kV trở xuống 
+b. 110kV trở lên 
+c. từ 400V trở xuống 
+d. 220kV trở lên 
+
+Dựa vào IEC và dung lượng tụ bù thực tế, hãy chọn bù cho động cơ có công suất 90kW để tăng hệ số công suất từ 0.75 lên 0.96:
+$$\cos\varphi_1 = 0{,}75 \implies \sin\varphi_1 = \sqrt{1 - 0{,}75^2} \approx 0{,}6614 \implies \tan\varphi_1 \approx 0{,}8819 \\
+\cos\varphi_2 = 0{,}96 \implies \sin\varphi_2 = \sqrt{1 - 0{,}96^2} = 0{,}28 \implies \tan\varphi_2 \approx 0{,}2917 \\
+Q_{\text{bù}} = P \cdot (\tan\varphi_1 - \tan\varphi_2) = 90 \cdot (0{,}8819 - 0{,}2917) \approx 53{,}1\text{ kVAr}$$
+*a. 50kVAr.
+b. 40kVAr.
+c. 25kVAr.
+d. 30kVAr.
+
+Cấu tạo của Recloser bao gồm:
+a. CB + FCO
+*b. CB + Control Unit 
+c. CB + Fuse
+d. CB + LBS
+
+Cáp hạ thế 3 lõi thường được sử dụng cho:
+a. Tất cả đều đúng 
+b. Tải 3 pha cân bằng trong mọi trường hợp 
+*c. Tải 3 pha cân bằng, công suất trung bình và nhỏ 
+d. Tải 3 pha, công suất lớn 
+
+Theo độ tin cậy Cung cấp điện, phụ tải tiêu thụ điện được phân thành:
+a. Chế độ làm việc: dài hạn, ngắn hạn 
+b. Đặc điểm phụ tải: Công nghiệp, nông nghiệp, dịch vụ 
+*c. Hộ loại 1, hộ loại 2, hộ loại 3.
+d. Ba loại: Hộ tiêu thụ loại A, hộ tiêu thụ loại B, hộ tiêu thụ loại C 
+
+Chọn dây/cáp kết hợp với việc chọn thiết bị bảo vệ nhằm mục đích:
+a. Tiết kiệm chi phí 
+b. Đảm bảo thiết bị bảo vệ hoạt động chính xác 
+*c. Đảm bảo thiết bị bảo vệ có thể bảo vệ được dây/cáp khi quá tải/ngắn mạch 
+d. Đảm bảo dây/cáp không bị chạm chập 
+
+Thiết bị đóng cắt hạ thế như hình có tên và dòng định mức là:
+@img images/Gemini_Generated_Image_8feb0e3ec509bf2f.png
+a. ACB, dòng định mức 20A 
+b. MCCB, dòng định mức 20A 
+*c. MCB, dòng định mức 20A 
+d. VCB, dòng định mức 20A 
+
+Tủ điện trung thế gồm 3 ngăn lộ như hình bên dưới được gọi là tủ:
+@img images/Gemini_Generated_Image_a8a2faef2f29158f.png
+a. Root Main Unit 
+*b. Ring Main Unit 
+c. Remote Medium Voltage Unit 
+d. Ring Medium Voltage Main Unit 
+
+Biện pháp nào được sử dụng để bảo vệ tụ bù khi có sóng hài:
+a. Sử dụng bộ lọc sóng hài 
+b. Tùy từng trường hợp tổng công suất thiết bị sinh sóng hài 
+*c. Sử dụng cuộn kháng triệt sóng hài 
+d. Điện áp tự tăng 10% 
+
+Dòng phát nóng cho phép Iz của cáp/dây dẫn là:
+*a. Dòng làm việc lâu dài cho phép đã hiệu chỉnh theo điều kiện lắp đặt thực tế
+b. Tất cả đều sai 
+c. Dòng làm việc lâu dài cho phéo trong điều kiện lắp đặt thực tế 
+d. Dòng làm việc lâu dài cho phép đã hiệu chỉnh theo điều kiện lắp đặt qui định của nhà chế tạo 
