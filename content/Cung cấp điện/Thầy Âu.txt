@@ -1,0 +1,119 @@
+Chu trình vận hành của máy cắt trung thế (Operating Sequence) O-0.3s-CO-180s-CO cho biết điều gì?
+a. Máy cắt mở ra trong 0.3s, sau đó tự đóng lại, nếu còn sự cố thì mở ra 180s rồi lại đóng lại
+*b. Khi sử dụng với relay tự đóng lại 79, máy cắt sẽ mở ra và chờ 0.3s mới đóng lại, nếu còn sự cố sẽ mở ra và chờ 180s sau mới đóng lại, nếu tiếp tục còn sự cố sẽ mở máy cắt ra luôn
+c. Máy cắt chỉ hoạt động trong trường hợp khẩn cấp và đóng lại sau khi kiểm tra
+d. Máy cắt chỉ đóng lại khi có tín hiệu từ hệ thống báo động
+
+Tủ phân phối dạng 1 (Form 1) thường được sử dụng cho:a. Ngăn tủ cáp xuất MFĐ
+b. Ngăn tủ cáp xuất MBA
+*c. Ngăn tủ cáp xuất ngõ ra
+d. Ngăn tủ tụ bù
+
+Cầu chì HRC (High Rupturing Capability) ứng dụng trong việc:
+*a. Bảo vệ máy biến áp trong ngăn trạm biến áp hợp bộ
+b. Hạn chế dòng ngắn mạch
+c. Kết hợp với ACB
+d. Bảo vệ động cơ trong ngăn MCC
+
+Với IZ là khả năng mang tải của dây dẫn, IB là dòng định mức của tải, K là hệ số hiệu chỉnh, điều kiện lựa chọn dây dẫn mạng điện hạ áp:
+a. K.IB = IZ
+b. K.IZ <= IB
+c. K.IB >= IZ
+*d. K.IZ >= IB
+
+Đối với chống sét van (LA) bảo vệ trạm biến áp 22/0,4kV, thông số điện áp UMCOV là:
+a. Điện áp quá áp tạm thời
+*b. Điện áp làm việc liên tục lớn nhất
+c. Điện áp quá áp liên tục
+d. Điện áp làm việc tạm thời lớn nhất
+
+Điều kiện nào KHÔNG cần kiểm tra khi lựa chọn tiết diện dây/cáp:
+a. Tiết diện tối thiểu theo điều kiện độ bền cơ
+*b. Chiều dài cực tiểu cho phép
+c. Ổn định nhiệt khi ngắn mạch
+d. Sụt áp cho phép
+
+Hiện nay, KHÔNG SỬ DỤNG MV-CB loại:
+*a. OCB
+b. Tùy từng trường hợp
+c. SF6 CB
+d. VCB
+
+MCB (Miniature Circuit Breaker) đặc tuyến bảo vệ có đặc điểm:
+a. Cơ cấu nhiệt cố định, cơ cấu từ cố định
+*b. Cơ cấu nhiệt cố định, cơ cấu từ điều chỉnh
+c. Cơ cấu từ cố định, cơ cấu nhiệt điều chỉnh
+d. Cơ cấu từ và nhiệt đều cố định
+
+Ký hiệu tủ điện chính trong sơ đồ nguyên lý hệ thống cung cấp điện, phát biểu nào SAI:
+*a. EMSB
+b. DB
+c. MCB
+d. ACB
+
+Việc phối hợp bảo vệ giữa các CB nhằm mục đích:
+a. Tăng khả năng bảo vệ cho tất cả các thiết bị điện
+b. Cung cấp quá tải cho tất cả các thiết bị trong mạch
+*c. CB ngay trước điểm sự cố ngắt khi có sự cố
+d. Giảm giá trị dòng điện ngắn mạch cho thiết bị bảo vệ
+
+Để nâng cao độ liên tục cung cấp điện cho mạng phân phối trung áp, thiết bị thường được sử dụng:
+a. Máy cắt điện từ
+b. Máy cắt tự động
+*c. Máy cắt tự đóng lại Recloser
+d. Máy cắt với bảo vệ ngắn mạch
+
+Cho biết Ib là dòng định mức MBA phía trung thế, IC dòng ngắn mạch phía hạ thế quy về trung thế, dòng định mức In của FCO được chọn theo điều kiện:
+a. 1.4Ib < In < IC
+*b. 1.4Ib < In < IC/6
+c. In > IC/6
+d. In = Ib
+
+Cáp xuất hạ áp cấp điện từ MBA 2000kVA, 22/0.4kV đến tủ phân phối chính, loại cáp sử dụng hợp lý? Cho biết cáp đi trên máng cáp:
+a. Cáp 1C, Cu/XPLE/PVC
+b. Cáp 1C, Cu/PVC
+c. Cáp 4C, Cu/PVC
+*d. Cáp 4C, Cu/XPLE/PVC
+
+MCCB công nghiệp không có loại đặc tuyến bảo vệ nào:
+a. Tất cả đều đúng
+b. C
+c. D
+*d. B
+
+The RMU in Medium Voltage Network that means:
+*a. Ring Main Unit
+b. Ring Medium Voltage Main Unit
+c. Remote Medium Voltage Unit
+d. Root Main Unit
+
+Khi lựa chọn MCCB bảo vệ cho động cơ cần thỏa điều kiện:
+a. InCB >= Iđộng cơ và Im = IStart
+b. IrCB >= Iđộng cơ
+c. Im = IStart
+*d. Im > IStart và InCB >= Iđộng cơ
+
+Cơ cấu cắt điện tử (Electronic Trip Unit) KHÔNG được sử dụng trong:
+a. MCCB
+b. Tùy từng trường hợp
+c. ACB
+*d. MCB
+
+Mạch ba pha sử dụng cáp 4x1Cx120mm² Cu/XPLE/PVC thì tiết diện dâybảo vệ PE được chọn là:
+*a. 60mm²
+b. 120mm²
+c. 70mm²
+d. 95mm²
+
+Trạm biến áp 400 kVA, 22/0.4kV, cơ cấu đo đếm điện năng đặt phía hạ thế, biến dòng đo lường hạ thế (CT) có tỉ số biến hợp lý:
+a. 40/5
+b. 15 /5
+*c. 400/5
+d. 600/5
+
+IP là chữ viết tắt:
+a. Indicator Protection
+b. Ingress Protection
+c. International Protection
+*d. Ingress Protection & International Protection
+
